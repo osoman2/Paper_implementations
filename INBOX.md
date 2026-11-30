@@ -1,5 +1,5 @@
 # INBOX — JournalClub.io Paper Scan
-Last updated: 2026-11-29
+Last updated: 2026-11-30
 
 
 
@@ -18,6 +18,11 @@ Last updated: 2026-11-29
 
 
 
+
+
+## New Papers (this run — 2026-11-30)
+
+No new candidates: no newsletter emails (JournalClub, AlphaSignal) and no feed items after 2026-11-28 (feeds fetched 2026-11-29). No open agent PRs. Backlog unchanged (CUA-SEE 8/10, Lazy Agents 8/10 re-listed, not re-scored).
 
 ## New Papers (this run — 2026-11-29)
 
