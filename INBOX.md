@@ -1,5 +1,5 @@
 # INBOX — JournalClub.io Paper Scan
-Last updated: 2026-11-30
+Last updated: 2026-12-01
 
 
 
@@ -19,6 +19,50 @@ Last updated: 2026-11-30
 
 
 
+
+
+## New Papers (this run — 2026-12-01)
+
+No newsletter emails (JournalClub, AlphaSignal) after 2026-11-28. Candidates come from the Hugging Face Daily Papers feed (fetched 2026-12-01). GitHub feed repos (oobabooga-webui, applio-fp8, facefusion-fp8, ldsr-portable-x64, t2i-fp8) are repackaged-binary spam, not scored.
+
+### 🧠 [More Informed Teachers, Less Reliable Supervision: Privileged On-Policy Distillation for RAG] — Score 8/10
+**Source:** Hugging Face Daily Papers · 2026-11-30
+**Link:** https://arxiv.org/abs/2611.36826
+On-policy distillation for retrieval-augmented generation: a teacher with privileged information can give worse supervision because the student is updated on its own sampled tokens. Direct RAG and training relevance. **poc_idea:** simulate teacher/student token supervision with and without privileged context and show where answer-sequence alignment breaks.
+**Implemented:** Yes — `hf-space/priv_opd/` · Tab 60 in `hf-space/app.py` (2026-12-01)
+
+### 🤖 [Maco-RL: Scaling Agent Capabilities with Mixed-Task Reinforcement Learning] — Score 7/10
+**Source:** Hugging Face Daily Papers · 2026-11-30
+**Link:** https://arxiv.org/abs/2611.34703
+Quota-based asynchronous rollout scheduling and Tri-Buffer Sampling for mixed-task agent RL.
+
+### 🤖 [REE: A Scientific Research Entrance Exam for AI Agents] — Score 7/10
+**Source:** Hugging Face Daily Papers · 2026-11-30
+**Link:** https://arxiv.org/abs/2611.34646
+Benchmark of 100 open-ended research problems for autonomous research agents.
+
+### 🤖 [LightDecision-1: An Open-Vocabulary Probabilistic Multimodal Decision Model] — Score 6/10
+**Source:** Hugging Face Daily Papers · 2026-11-30
+**Link:** https://arxiv.org/abs/2611.37375
+Calibrated distributions over language action options in one forward pass.
+
+### 🤖 [BaseRSI: Recursive Self-Improvement of a Base VLM via Training-Free Harness Internalization] — Score 6/10
+**Source:** Hugging Face Daily Papers · 2026-11-30
+**Link:** https://arxiv.org/abs/2611.24578
+Training-free block-wise activation edits internalize harness gains.
+
+### 🌐 [EponaX: Recipes for Training and Deploying World-Action Models in the Real World] — Score 4/10
+**Source:** Hugging Face Daily Papers · 2026-11-30
+**Link:** https://arxiv.org/abs/2611.35081
+Autonomous driving world-action models; no LLM engineering angle.
+
+### 🌐 [LongWM-Bench: Benchmarking Persistent and Navigable Worlds over Long-Horizon Interaction] — Score 4/10
+**Source:** Hugging Face Daily Papers · 2026-11-30
+**Link:** https://arxiv.org/abs/2611.36088
+
+### 🌐 [MediaStormBench-CameraLog: Can Multimodal Models Identify a Camera's Log Curve?] — Score 3/10
+**Source:** Hugging Face Daily Papers · 2026-11-30
+**Link:** https://arxiv.org/abs/2611.32172
 
 ## New Papers (this run — 2026-11-30)
 
