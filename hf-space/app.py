@@ -9152,6 +9152,43 @@ with gr.Blocks(title="Vector Ridge Lab — POC demos", theme=LAB_THEME, css=LAB_
                 "---\n**Applicable to:** linear-attention and hybrid long-context models, training-stability monitoring. "
                 "Related to Tab 56 (Multi-Branch Transformer, efficiency). Illustration only."
             )
+        with poc_tab("Privileged On-Policy Distillation: why a more informed RAG teacher can supervise worse"):
+            gr.Markdown(
+                "## Privileged On-Policy Distillation: why a more informed RAG teacher can supervise worse\n"
+                "*Source: Hugging Face Daily Papers · 2026-11-30 · Score 8/10*\n\n"
+                "The paper finds that in on-policy distillation for retrieval-augmented generation, a teacher with "
+                "privileged information can give less useful supervision, because the student is updated on its own "
+                "sampled tokens and the supervised answer sequence must be aligned. This demo uses a toy tabular "
+                "student, not the paper's models or data."
+            )
+            with gr.Tabs():
+                with gr.Tab("Findings"):
+                    from priv_opd import FINDINGS as PO_CARDS
+                    for card in PO_CARDS:
+                        gr.Markdown(f"### {card['name']}\n\n{card['body']}")
+                with gr.Tab("Teacher Comparison"):
+                    from priv_opd import compare as po_compare
+                    with gr.Row():
+                        po_l = gr.Number(value=8, label="Answer length (tokens)")
+                        po_v = gr.Number(value=12, label="Vocabulary size")
+                        po_t = gr.Number(value=300, label="Training steps")
+                        po_s = gr.Number(value=0.95, label="Privileged teacher sharpness (0-1)")
+                        po_b = gr.Number(value=0.45, label="Plain teacher mass on gold token (0-1)")
+                    po_btn = gr.Button("Simulate")
+                    po_txt = gr.Markdown()
+                    po_tbl = gr.Dataframe(value=[], headers=["Supervision", "Step", "P(gold sequence)", "Token accuracy"],
+                                          interactive=False)
+                    po_btn.click(lambda l, v, t, s, b: po_compare(l, v, t, s, b), [po_l, po_v, po_t, po_s, po_b],
+                                 [po_txt, po_tbl])
+                with gr.Tab("Implementation Patterns"):
+                    from priv_opd import IMPL_PATTERNS as PO_PATTERNS
+                    for p_ in PO_PATTERNS:
+                        gr.Markdown(f"#### {p_['name']}\n\n{p_['description']}")
+                        gr.Code(value=p_["code"], language="python", label=p_["name"])
+            gr.Markdown(
+                "---\n**Applicable to:** RAG fine-tuning, student-teacher distillation, training data alignment. "
+                "Related to Tab 55 (decision roles in agents). Illustration only."
+            )
 
     wire_navigation(demo, region_dd, poc_dd, poc_tabs)
 
