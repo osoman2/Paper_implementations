@@ -9189,6 +9189,40 @@ with gr.Blocks(title="Vector Ridge Lab — POC demos", theme=LAB_THEME, css=LAB_
                 "---\n**Applicable to:** RAG fine-tuning, student-teacher distillation, training data alignment. "
                 "Related to Tab 55 (decision roles in agents). Illustration only."
             )
+        with poc_tab("Freehand: why a minimal agent harness beats a scripted one as models get stronger"):
+            gr.Markdown(
+                "## Freehand: why a minimal agent harness beats a scripted one as models get stronger\n"
+                "*Source: Hugging Face Daily Papers · 2026-12-02 · Score 9/10*\n\n"
+                "The paper reports that a general-purpose harness giving the model a shell, memory and a meter, "
+                "while presetting as few decisions as possible, outperforms first-party and other harnesses, "
+                "especially as models grow stronger. This demo uses a toy step-budget simulation, not the "
+                "paper's harness, models or benchmarks."
+            )
+            with gr.Tabs():
+                with gr.Tab("Findings"):
+                    from freehand import FINDINGS as FH_CARDS
+                    for card in FH_CARDS:
+                        gr.Markdown(f"### {card['name']}\n\n{card['body']}")
+                with gr.Tab("Harness Comparison"):
+                    from freehand import compare as fh_compare
+                    with gr.Row():
+                        fh_n = gr.Number(value=400, label="Tasks per model strength")
+                        fh_b = gr.Number(value=14, label="Step budget")
+                        fh_s = gr.Number(value=0, label="Seed")
+                    fh_btn = gr.Button("Simulate")
+                    fh_txt = gr.Markdown()
+                    fh_tbl = gr.Dataframe(value=[], headers=["Model strength", "Scripted solve rate", "Minimal solve rate", "Gap"],
+                                          interactive=False)
+                    fh_btn.click(lambda n, b, s: fh_compare(n, b, s), [fh_n, fh_b, fh_s], [fh_txt, fh_tbl])
+                with gr.Tab("Implementation Patterns"):
+                    from freehand import IMPL_PATTERNS as FH_PATTERNS
+                    for p_ in FH_PATTERNS:
+                        gr.Markdown(f"#### {p_['name']}\n\n{p_['description']}")
+                        gr.Code(value=p_["code"], language="python", label=p_["name"])
+            gr.Markdown(
+                "---\n**Applicable to:** agent harness design, tool-use loops, budget-aware agents. "
+                "Related to Tab 14 (Self-Harness) and Tab 53 (MemoryTax). Illustration only."
+            )
 
     wire_navigation(demo, region_dd, poc_dd, poc_tabs)
 
