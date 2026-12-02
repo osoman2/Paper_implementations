@@ -1,5 +1,5 @@
 # INBOX — JournalClub.io Paper Scan
-Last updated: 2026-12-01
+Last updated: 2026-12-02
 
 
 
@@ -20,6 +20,52 @@ Last updated: 2026-12-01
 
 
 
+
+
+## New Papers (this run — 2026-12-02)
+
+No newsletter emails (JournalClub, AlphaSignal) after 2026-12-01. Candidates come from the Hugging Face Daily Papers feed (fetched 2026-12-02).
+
+### 🤖 [Freehand: The Bitter Lesson Comes to Agent Harnesses] — Score 9/10
+**Source:** Hugging Face Daily Papers · 2026-12-02
+**Link:** https://arxiv.org/abs/2612.02442
+A general-purpose agent harness that gives the model a shell, memory and a meter while presetting as few decisions as possible beats first-party and other harnesses across domains and frontier models, with the gap growing as models get stronger. Direct agent-orchestration relevance. Overlaps Tab 14 (Self-Harness) and Tab 53 (MemoryTax). **poc_idea:** simulate scripted vs minimal harness across model strengths and show the growing gap.
+**Implemented:** Yes — `hf-space/freehand/` · Tab 61 in `hf-space/app.py` (2026-12-02)
+
+### 🧪 [EvalOpt: Evolving Evaluators for Open-Ended Tasks with Human Feedback] — Score 8/10
+**Source:** Hugging Face Daily Papers · 2026-12-02
+**Link:** https://arxiv.org/abs/2612.02431
+Evolves task evaluators from human feedback with frozen base-model weights, using disagreement-based preference mining and depth-first search. Direct LLM-eval relevance. **poc_idea:** simulate evaluator evolution from disagreement-mined preference pairs.
+
+### 🤖 [EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training] — Score 7/10
+**Source:** Hugging Face Daily Papers · 2026-12-02
+**Link:** https://arxiv.org/abs/2611.41901
+Environment evolution organized around traceable training targets for tool-using agents. Related to CUA-SEE (2026-11-26).
+
+### 🤖 [Sage-Med-Harness: Scaling Medical Agents with a Co-Evolving Component Ecosystem] — Score 6/10
+**Source:** Hugging Face Daily Papers · 2026-12-02
+**Link:** https://arxiv.org/abs/2612.02356
+Reusable verified medical agents from a component ecosystem; domain-specific.
+
+### 🗣️ [Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation] — Score 5/10
+**Source:** Hugging Face Daily Papers · 2026-12-02
+**Link:** https://arxiv.org/abs/2612.02084
+Full-duplex omni-model that delegates long tasks to a backend; mostly speech/multimodal.
+
+### 🎬 [VideoRSI: Verifiable Self-Improvement for Code-to-Video Generation] — Score 4/10
+**Source:** Hugging Face Daily Papers · 2026-12-02
+**Link:** https://arxiv.org/abs/2611.38151
+Video generation domain; limited fit.
+
+### 👁️ [LIFE-VLR: Revisiting Formation, Evolution, and Readout in Visual Latent Reasoning] — Score 4/10
+**Source:** Hugging Face Daily Papers · 2026-12-02
+**Link:** https://arxiv.org/abs/2611.39353
+Visual latent reasoning; multimodal research, tangential.
+
+### 🎬 [Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond] — Score 3/10
+**Source:** Hugging Face Daily Papers · 2026-12-02
+**Link:** https://arxiv.org/abs/2612.02428
+Video-generation survey; not AI-engineering focused.
 
 ## New Papers (this run — 2026-12-01)
 
