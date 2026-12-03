@@ -1,5 +1,5 @@
 # INBOX — JournalClub.io Paper Scan
-Last updated: 2026-12-02
+Last updated: 2026-12-03
 
 
 
@@ -21,6 +21,11 @@ Last updated: 2026-12-02
 
 
 
+
+
+## New Papers (this run — 2026-12-03)
+
+No new candidates: no JournalClub/AlphaSignal emails since 2026-12-02 and the Hugging Face Daily Papers / GitHub feeds returned 0 items. Nothing re-listed. Backlog (>= 8) unchanged.
 
 ## New Papers (this run — 2026-12-02)
 
