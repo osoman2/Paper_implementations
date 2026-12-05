@@ -1,0 +1,473 @@
+{
+ "fetched_at": "2026-12-05T20:35:27+00:00",
+ "items": [
+  {
+   "source": "huggingface",
+   "date": "2026-12-04",
+   "title": "Time to Ground: Can GUI Grounding Match Human Efficiency?",
+   "url": "https://arxiv.org/abs/2611.41659",
+   "repo": "https://github.com/DANG-ai/ScreenSpot-Efficiency-Code",
+   "signal": "271 upvotes",
+   "summary": "GUI tasks require repeated visual grounding, whose efficiency is key to completion time. Efficiency relative to humans matters for agents' practical value and adoption. High-performing agents often pursue accuracy through extended reasoning, zooming, and cropping at substantial latency costs, yet this trade-off lacks systematic human-referenced evaluation. We introduce ScreenSpot-Efficiency (SS-E), the most comprehensive GUI grounding efficiency benchmark to date. Its 9,160 tasks from real screen recordings span 36 scenario types across diverse devices, covering the vast majority of everyday w"
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-04",
+   "title": "PuzzleMixEscape: Let Multimodal Large Language Models Explore, Think, and Act",
+   "url": "https://arxiv.org/abs/2612.00725",
+   "repo": "https://github.com/r1234chen/PuzzleMixEscape",
+   "signal": "234 upvotes",
+   "summary": "PuzzleMixEscape is an interactive 3D escape-room benchmark that reveals frontier multimodal large language models struggle with long-horizon exploration and multi-stage reasoning, and CoordMem, an evidence-grounded memory architecture, improves performance by selectively surfacing task-relevant context."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-04",
+   "title": "Recurloop Transformer: Superposition Across Depth and Tokens",
+   "url": "https://arxiv.org/abs/2612.03907",
+   "repo": "https://github.com/zgcagi/Recurloop",
+   "signal": "125 upvotes",
+   "summary": "Scaling large language models has relied on growing parameters, data, and compute together, leaving open how far efficiency can be pushed at fixed parameter count, in both finite-data and fresh-data regimes. A natural route is superposition, reusing shared weights for multiple computation steps along the two orthogonal dimensions of autoregressive modeling. Vertical depth loops iterate shared layers within each token, while horizontal cross-token loops pass each position's final state to the next token. Unifying both promises compounding gains, yet naive single-stream composition creates a rep"
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-04",
+   "title": "Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky",
+   "url": "https://arxiv.org/abs/2612.05086",
+   "repo": "https://github.com/naver-ai/seoul-world-model-2",
+   "signal": "96 upvotes",
+   "summary": "Simulating a hypothetical scenario in a real city requires more than rendering it: one must determine what the scenario implies at that location, and where and from what height to observe it. A flood spreading across a district is best seen from above; a tree falling onto a street, from the ground. A recent real-city world model, Seoul World Model (SWM1), renders long-range videos across Seoul from retrieved street-view images, but it leaves these decisions to user-specified text prompts and camera paths, and it observes the city only from street level. To mitigate these limitations, we presen"
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-04",
+   "title": "Agentic Geometric Perception",
+   "url": "https://arxiv.org/abs/2612.06322",
+   "repo": "",
+   "signal": "77 upvotes",
+   "summary": "An AI agent that writes and executes sample-specific programs at test time improves geometric perception tasks such as pose estimation, point tracking, and view synthesis without task-specific training."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-04",
+   "title": "AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression",
+   "url": "https://arxiv.org/abs/2612.05524",
+   "repo": "",
+   "signal": "48 upvotes",
+   "summary": "AnyFlow 2.0 uses distributional trajectory regression to jointly apply trajectory and distribution supervision on the same on-policy student states, improving diversity and stability in few-step diffusion distillation and achieving state-of-the-art data-free distillation across image, video, and omnimodal models."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-04",
+   "title": "USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation",
+   "url": "https://arxiv.org/abs/2612.03411",
+   "repo": "https://github.com/NVlabs/USDCraft",
+   "signal": "45 upvotes",
+   "summary": "Simulation-ready everyday objects are essential for robot learning in simulation, where policies must handle objects that combine physically different parts. Existing generators cannot give every part of an object its own physical model. Even with the right physical models, an asset often fails to simulate stably, and prior methods repair it by simulating each object separately, so a fix found for one object does not help the next. To address these limitations, we introduce USDCraft v2, which formulates everyday-object generation as self-improving physics-typed programmatic modeling with a cod"
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-04",
+   "title": "From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training",
+   "url": "https://arxiv.org/abs/2612.05163",
+   "repo": "",
+   "signal": "39 upvotes",
+   "summary": "Embodied agents must acquire and interpret visual evidence to act reliably in changing environments. While perception and spatial tools can supply such evidence, effective use requires learning when to invoke them, how to combine their outputs, and how to respond to execution feedback. We introduce EviPilot, a VLM trained through a unified code-based harness that connects visual reasoning and environment interaction. A persistent Python workspace enables the model to compose tools, compute over their outputs, and reuse intermediate results. Training combines cold-start supervised fine-tuning w"
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-03",
+   "title": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
+   "url": "https://arxiv.org/abs/2612.04362",
+   "repo": "https://github.com/MirroS-Lab/EmbodiVerse",
+   "signal": "215 upvotes",
+   "summary": "Existing benchmarks for physical AI remain concentrated on a narrow range of robotic platforms and activities, limiting their ability to assess unfamiliar embodiment use in unexpected conditions. We introduce EmbodiVerse, the first large-scale benchmark focused on open-world embodiments and task scenarios. It comprises 1,000 tasks spanning 143 embodiments, derived from real-world scenarios and constructed through a comprehensive real-to-sim pipeline. Beyond ideal operating conditions, EmbodiVerse incorporates disruptions encountered in practical deployment, evaluating adaptation to missing con"
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-03",
+   "title": "Beers: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model",
+   "url": "https://arxiv.org/abs/2612.03216",
+   "repo": "https://github.com/ernie-research/Beers",
+   "signal": "109 upvotes",
+   "summary": "Beers is an end-to-end unified multimodal model that preserves a pretrained vision-language model's visual encoder and language backbone to share computation across understanding, generation, and editing, using a dimension bottleneck and progressive training to achieve strong generation while retaining understanding."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-03",
+   "title": "WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation",
+   "url": "https://arxiv.org/abs/2612.01618",
+   "repo": "https://github.com/WeChatCV/WeGen2",
+   "signal": "86 upvotes",
+   "summary": "WeGen2 is a unified foundation model for multimodal creation that combines an asymmetrical Mixture-of-Transformer with progressive heterogeneous training to improve generation and editing across text, images, and context."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-03",
+   "title": "Seeing Motion from the Right Perspective: Improving MLLMs with Question-Aligned Relative Trajectories for 4D Understanding",
+   "url": "https://arxiv.org/abs/2612.04349",
+   "repo": "https://github.com/cvlab-kaist/Quartet4D",
+   "signal": "70 upvotes",
+   "summary": "Quartet4D improves 4D question answering in multimodal large language models by constructing and using question-aligned relative trajectories instead of world coordinate trajectories."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-03",
+   "title": "DiffusionPOND: Scalable and Online Reinforcement Learning for Few-step Diffusion Models",
+   "url": "https://arxiv.org/abs/2612.03900",
+   "repo": "https://github.com/Tencent-TEXCH/DiffusionPOND",
+   "signal": "64 upvotes",
+   "summary": "DiffusionPOND is an online reinforcement learning framework that trains few-step generative models by matching rollout distributions using black-box rewards, removing reliance on pretrained teachers, reward gradients, or explicit likelihoods."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-03",
+   "title": "3AGameFactory-GameBench: A Benchmark for Evaluating LLMs' Real-World Game Development Capabilities",
+   "url": "https://arxiv.org/abs/2612.01413",
+   "repo": "https://github.com/OpenDCAI/GameFactory-3A",
+   "signal": "58 upvotes",
+   "summary": "A new full-cycle game-production benchmark evaluates large language models and multimodal generative systems across construction, asset generation, and playtesting, showing that current models cannot reliably produce complete complex games."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-03",
+   "title": "Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning",
+   "url": "https://arxiv.org/abs/2612.02557",
+   "repo": "https://github.com/molinx-ai/Neso",
+   "signal": "48 upvotes",
+   "summary": "We introduce Neso, a family of open-weight robot-use agent (RUA) with 4B and 27B variants for closed-loop robot manipulation. Both models issue end-effector commands directly from task instructions, visual observa- tions, and robot state. We train Neso-27B through simulated interaction on LIBERO-Spatial tasks, without expert demonstrations or external action policies. To facilitate efficient reinforcement learning (RL) for Neso-27B, we devise Neso-RL that uses a tree-structured curriculum to accelerate exploration on full tasks, verifiable task progress to address sparse rewards, and staged co"
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-03",
+   "title": "DriveBlox: Driving Video Generation from Code-Defined Blocks World with Instance-Level Memory",
+   "url": "https://arxiv.org/abs/2612.04169",
+   "repo": "https://github.com/minseop-kwak/DriveBlox",
+   "signal": "45 upvotes",
+   "summary": "DriveBlox is a driving video diffusion model conditioned on a code-defined blocks world that enables precise instance and ego-motion control and long-rollout consistency through instance-level KV caching."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-02",
+   "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+   "url": "https://arxiv.org/abs/2612.02442",
+   "repo": "https://github.com/microsoft/FreeHand",
+   "signal": "182 upvotes",
+   "summary": "A general-purpose agent harness that gives models a shell, memory, and a meter while minimizing preset decisions outperforms first-party and other harnesses across domains and frontier models, especially as models grow stronger."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-02",
+   "title": "Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond",
+   "url": "https://arxiv.org/abs/2612.02428",
+   "repo": "https://github.com/GenRender-Hub/Awesome-Generative-Renderers",
+   "signal": "123 upvotes",
+   "summary": "Computer graphics separates building a scene from rendering it into pixels, whereas early text-to-video models folded both tasks into one generator. Recent systems are separating them again: what a video contains and how it unfolds are increasingly specified upstream -- through detailed prompts, reference images and clips, or spatial proxies from artists, programs, game engines, and simulators -- leaving the video model to preserve what is specified and fill in the remaining visual detail. We call video models used this way generative renderers, and argue that video generation is shifting from"
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-02",
+   "title": "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
+   "url": "https://arxiv.org/abs/2611.41901",
+   "repo": "https://github.com/microsoft/EnvOpt",
+   "signal": "98 upvotes",
+   "summary": "A framework organizes environment evolution around traceable training targets to enable data-centric recursive self-improvement for tool-using agents, improving target model performance on several benchmarks."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-02",
+   "title": "EvalOpt: Evolving Evaluators for Open-Ended Tasks with Human Feedback",
+   "url": "https://arxiv.org/abs/2612.02431",
+   "repo": "https://github.com/microsoft/EvalOpt",
+   "signal": "71 upvotes",
+   "summary": "EvalOpt evolves task evaluators from human feedback with fixed base-model weights, using disagreement-based preference mining and depth-first search to better align evaluations with human preferences on open-ended outputs."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-02",
+   "title": "Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation",
+   "url": "https://arxiv.org/abs/2612.02084",
+   "repo": "https://github.com/InternLM/Sage-Interaction",
+   "signal": "59 upvotes",
+   "summary": "Sage-Interaction is an interaction omni-model that supports real-time full-duplex conversation while asynchronously delegating longer tasks to a backend, trained with a role-playing multi-agent system and asymmetric audio-video supervision."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-02",
+   "title": "VideoRSI: Verifiable Self-Improvement for Code-to-Video Generation",
+   "url": "https://arxiv.org/abs/2611.38151",
+   "repo": "https://github.com/Steller-Chen/VideoRSI-code",
+   "signal": "57 upvotes",
+   "summary": "Verifying generated 3D scene programs through a unified 4D state enables reliable self-improvement of an LLM director for realistic code-to-video generation."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-02",
+   "title": "Sage-Med-Harness: Scaling Medical Agents with a Co-Evolving Component Ecosystem",
+   "url": "https://arxiv.org/abs/2612.02356",
+   "repo": "https://github.com/uni-medical/Sage-Med-Harness",
+   "signal": "53 upvotes",
+   "summary": "Sage-Med-Harness assembles and verifies reusable medical AI agents from a standardized component ecosystem and relation graph, enabling strong performance on viral genomics and pathology tasks."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-02",
+   "title": "CohereWorld: Reinforcing Spatial and Long-Horizon Consistency in Interactive World Models",
+   "url": "https://arxiv.org/abs/2612.02452",
+   "repo": "",
+   "signal": "39 upvotes",
+   "summary": "A reinforcement learning post-training framework with spatial and long-horizon consistency rewards improves interactive video world models' scene preservation across viewpoint changes and revisits, supported by new benchmarks."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-01",
+   "title": "AgentDoG2: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks",
+   "url": "https://arxiv.org/abs/2611.41434",
+   "repo": "",
+   "signal": "112 upvotes",
+   "summary": "Recent large language model (LLM) agents exhibit promising capabilities on complex long-horizon tasks yet introduce more challenging and covert safety risks. In this work, we propose an efficient framework for characterizing, evaluating, and mitigating these risks in long-horizon agent tasks. Specifically, we update the agentic safety taxonomy to accommodate emergent risks from long-horizon execution scenarios with ATBench-Pro. We further develop ManipulationArena and introduce goal manipulation attack methods, which frequently occur in long-horizon agent tasks. To identify these risks more ef"
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-01",
+   "title": "AAAWorld: How Far Are We From Generating AAA Games With a Single Prompt?",
+   "url": "https://arxiv.org/abs/2611.38800",
+   "repo": "https://github.com/InfRec-Cardinal/AAAWorld",
+   "signal": "112 upvotes",
+   "summary": "As Large Language Models (LLMs) advance in programming, complex game generation has emerged as a challenging testbed for spatial reasoning capability. However, evaluating generated games beyond runnability remains difficult: existing benchmarks rely mainly on programmatic checks or LLM-as-judges, overlooking the open-ended, subjective nature of player experience. We introduce AAAWorld, a human-grounded benchmark of 1,001 games across 15 primary and 42 secondary genres. Our play-before-judge protocol pairs synchronized gameplay recordings and inputs with human ratings to measure Reference Attai"
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-01",
+   "title": "LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?",
+   "url": "https://arxiv.org/abs/2611.34821",
+   "repo": "https://github.com/datamllab/LoopTitan",
+   "signal": "109 upvotes",
+   "summary": "Parameter revisit in looped Mixture-of-Experts provides little intrinsic benefit; observed gains stem mainly from network shape, residual scaling/optimizer effects, and added compute, motivating LoopTitan-Base as a stronger standard MoE baseline."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-01",
+   "title": "Skill-Venus: Towards Agent-Oriented Skill Search",
+   "url": "https://arxiv.org/abs/2611.38132",
+   "repo": "https://github.com/inclusionAI/Skill-Venus",
+   "signal": "94 upvotes",
+   "summary": "Skill-Venus enables LLM agents to autonomously search for and load skills during task execution, using synthesized trajectories and a masked contrastive objective to improve end-to-end task scores while reducing skill search calls."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-01",
+   "title": "EmbodiedExploreGym: Completing Embodied Tasks through Exploration, Interaction, and Memory",
+   "url": "https://arxiv.org/abs/2611.36464",
+   "repo": "https://github.com/NJU-LINK/EmbodiedExploreGym",
+   "signal": "88 upvotes",
+   "summary": "A configurable 3D benchmark evaluates multimodal large language models as embodied planners across 307 exploration and decision tasks, showing that long-term memory and cross-stage coordination drive success."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-01",
+   "title": "When Does Temporal Grounding Help Video Reasoning?",
+   "url": "https://arxiv.org/abs/2611.37452",
+   "repo": "https://github.com/shuyansy/TGR-Reliance",
+   "signal": "77 upvotes",
+   "summary": "A new benchmark and metric show that temporally grounded reasoning models often underuse their predicted evidence spans, but training with necessary evidence annotations and grounding-focused reinforcement learning improves both reliance and accuracy."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-01",
+   "title": "Native Scalable Memory Models with Transformers",
+   "url": "https://arxiv.org/abs/2611.37432",
+   "repo": "https://github.com/hustvl/MeT",
+   "signal": "68 upvotes",
+   "summary": "A hierarchical recurrent memory mechanism enables vision Transformers to scale memory capacity independently, improving video recognition accuracy with compact persistent state and minimal latency overhead."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-01",
+   "title": "MarrBench: Can Multimodal Agents Solve Classic Vision Tasks?",
+   "url": "https://arxiv.org/abs/2611.38006",
+   "repo": "https://github.com/OceanMind-Lab/MarrBench",
+   "signal": "62 upvotes",
+   "summary": "Multimodal agents increasingly do visual work, yet their vision is evaluated by answering questions about images or by computing results with operators and pretrained models, which credits a stated answer or the tools rather than the agent's own perception. We introduce MarrBench, which poses classic vision tasks to generalist agents under one rule: the image reaches only the model's vision encoder, and the result map must be drawn by a program the agent writes, re-executed without images and scored against hidden ground truth. The suite comprises 54 tasks in eight families: detecting edges an"
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-11-30",
+   "title": "EponaX: Recipes for Training and Deploying World-Action Models in the Real World",
+   "url": "https://arxiv.org/abs/2611.35081",
+   "repo": "https://github.com/GarlicBa/EponaX",
+   "signal": "117 upvotes",
+   "summary": "World-action models promise to turn predictive scene representations directly into driving decisions. Deploying these models on real vehicles requires processing multi-camera context and long-horizon dynamics within the onboard computation budget. The planner must also retrieve the right evidence as its trajectory hypothesis evolves. We introduce EponaX, which scales world-action modeling by rethinking how driving evidence is represented and converted into action. Our approach preserves fine-grained visual evidence, compresses calibrated surround observations into a compact multi-view represen"
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-11-30",
+   "title": "BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free Harness Internalization",
+   "url": "https://arxiv.org/abs/2611.24578",
+   "repo": "https://github.com/beita6969/BaseRSI",
+   "signal": "80 upvotes",
+   "summary": "BaseRSI internalizes harness improvements into a base model's weights through training-free, block-wise activation-guided edits, enabling recursive self-improvement that improves vision-language reasoning."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-11-30",
+   "title": "LongWM-Bench: Benchmarking Persistent and Navigable Worlds over Long-Horizon Interaction",
+   "url": "https://arxiv.org/abs/2611.36088",
+   "repo": "https://github.com/NJU-LINK/LongWM-Bench",
+   "signal": "63 upvotes",
+   "summary": "LongWM-Bench evaluates interactive world models over extended rollouts, revealing that visual consistency does not guarantee reliable control, memory retention, or coherent scene evolution."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-11-30",
+   "title": "LightDecision-1: An Open-Vocabulary Probabilistic Multimodal Decision Model",
+   "url": "https://arxiv.org/abs/2611.37375",
+   "repo": "https://github.com/LightDecision/lightdecision-1",
+   "signal": "52 upvotes",
+   "summary": "A family of open-vocabulary multimodal decision models produces calibrated probability distributions over natural-language action or answer options in a single forward pass, using permutation-equivariant option scoring and reinforcement-learning-based post-training, and achieves strong embodied-agent results."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-11-30",
+   "title": "MediaStormBench-CameraLog: Can Multimodal Models Identify a Camera's Log Curve?",
+   "url": "https://arxiv.org/abs/2611.32172",
+   "repo": "https://github.com/MediaStorm-Tech/MediaStormBench",
+   "signal": "52 upvotes",
+   "summary": "MediaStormBench is a multimodal benchmark for real-world film and television production, with each subset drawn from MediaStorm's day-to-day work. We release its first subset, MediaStormBench-CameraLog (CameraLogBench), on a common foundational task in footage ingest and initial color grading: identifying the Log curve of a clip without metadata. Cameras record Log footage by compressing a wide range of scene light into code values with a vendor-defined logarithmic curve, and color can be restored correctly only once that curve is known. The curve, however, is recorded only in file metadata, e"
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-11-30",
+   "title": "Maco-RL: Scaling Agent Capabilities with Mixed-Task Reinforcement Learning",
+   "url": "https://arxiv.org/abs/2611.34703",
+   "repo": "https://github.com/LiberCoders/Maco-RL",
+   "signal": "43 upvotes",
+   "summary": "Maco-RL scales mixed-task reinforcement learning through quota-based asynchronous rollout scheduling and Tri-Buffer Sampling, stabilizing training, allocating compute, and enabling continual domain expansion for stronger general agent capabilities."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-11-30",
+   "title": "KVAE-3.0: Extending Tokenizers Capabilities with Latent Alignment",
+   "url": "https://arxiv.org/abs/2611.36545",
+   "repo": "",
+   "signal": "35 upvotes",
+   "summary": "State-of-the-art results in multimodal generation are achieved by Latent Diffusion Models (LDM), which rely on continuous representations of source media. Such representations should carry features of original data distribution, be compact enough for later computations and overall denoising predisposition (e.g. in flow matching approach). This report presents KVAE-3.0, set of tokenizers for audio/image/video domains with latent spaces possessing such properties, what is shown in series of experiments. Specifically, KVAE-Audio-Stereo is a 48 kHz VAE for general stereo audio at a 50 Hz latent ra"
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-11-30",
+   "title": "REE: A Scientific Research Entrance Exam for AI Agents",
+   "url": "https://arxiv.org/abs/2611.34646",
+   "repo": "https://github.com/TokenWave-AI/REE",
+   "signal": "34 upvotes",
+   "summary": "Autonomous research agents are emerging as a promising approach to scientific problem-solving across disciplines, owing to their growing ability to improve a solution through repeated experiments. Evaluating this ability requires benchmarks that pose open-ended research problems and measure improvements over established scientific methods. We introduce REE (Research Entrance Exam), a benchmark that tests AI agents on scientific research. It consists of 100 open-ended research problems spanning five broad scientific areas and 23 domains. To ensure high quality, every problem is drawn from activ"
+  },
+  {
+   "source": "github",
+   "date": "2026-12-02",
+   "title": "wrong-nebula/forma: A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+   "url": "https://github.com/wrong-nebula/forma",
+   "repo": "https://github.com/wrong-nebula/forma",
+   "signal": "9491 stars",
+   "summary": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server"
+  },
+  {
+   "source": "github",
+   "date": "2026-12-04",
+   "title": "rinbayconra1977/mit-institute-free-ai-api: Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.",
+   "url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api",
+   "repo": "https://github.com/rinbayconra1977/mit-institute-free-ai-api",
+   "signal": "843 stars",
+   "summary": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever."
+  },
+  {
+   "source": "github",
+   "date": "2026-12-04",
+   "title": "okimesem1983/blender-ai-mcp-addon: AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
+   "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
+   "repo": "https://github.com/okimesem1983/blender-ai-mcp-addon",
+   "signal": "819 stars",
+   "summary": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration."
+  },
+  {
+   "source": "github",
+   "date": "2026-11-29",
+   "title": "mocasus/unprompted: Art-directed web design engine & anti-slop filter for AI coding agents: 7 WCAG-checked archetypes, Tailwind v4 & shadcn exporters, 67-check evidence gate + auto-fixer, and a 6-tool MCP server.",
+   "url": "https://github.com/mocasus/unprompted",
+   "repo": "https://github.com/mocasus/unprompted",
+   "signal": "675 stars",
+   "summary": "Art-directed web design engine & anti-slop filter for AI coding agents: 7 WCAG-checked archetypes, Tailwind v4 & shadcn exporters, 67-check evidence gate + auto-fixer, and a 6-tool MCP server."
+  },
+  {
+   "source": "github",
+   "date": "2026-12-01",
+   "title": "l0K1ngg/how-to-train-your-gpt-zh: How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
+   "url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
+   "repo": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
+   "signal": "434 stars",
+   "summary": "How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释"
+  },
+  {
+   "source": "github",
+   "date": "2026-11-28",
+   "title": "itsthecsguy/ratchet: Typecheck your skills. Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic rules across coding-agent harnesses.",
+   "url": "https://github.com/itsthecsguy/ratchet",
+   "repo": "https://github.com/itsthecsguy/ratchet",
+   "signal": "432 stars",
+   "summary": "Typecheck your skills. Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic rules across coding-agent harnesses."
+  },
+  {
+   "source": "github",
+   "date": "2026-12-02",
+   "title": "matheusmongarde/zapflow: 🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA (Claude, GPT, Gemini) rodando no seu PC ou VPS.",
+   "url": "https://github.com/matheusmongarde/zapflow",
+   "repo": "https://github.com/matheusmongarde/zapflow",
+   "signal": "378 stars",
+   "summary": "🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA (Claude, GPT, Gemini) rodando no seu PC ou VPS."
+  },
+  {
+   "source": "github",
+   "date": "2026-11-30",
+   "title": "xintu1314/screenbench: Multi-Screen UI Design Systems & Local MCP Visual Workbench for Claude Code, Cursor, Codex & Antigravity.",
+   "url": "https://github.com/xintu1314/screenbench",
+   "repo": "https://github.com/xintu1314/screenbench",
+   "signal": "245 stars",
+   "summary": "Multi-Screen UI Design Systems & Local MCP Visual Workbench for Claude Code, Cursor, Codex & Antigravity."
+  },
+  {
+   "source": "github",
+   "date": "2026-11-28",
+   "title": "Oathbreaker-AI/oathburn: Make abliterated models: automatic abliteration and refusal removal for LLMs. A maintained fork of Heretic, by Oathbreaker.",
+   "url": "https://github.com/Oathbreaker-AI/oathburn",
+   "repo": "https://github.com/Oathbreaker-AI/oathburn",
+   "signal": "213 stars",
+   "summary": "Make abliterated models: automatic abliteration and refusal removal for LLMs. A maintained fork of Heretic, by Oathbreaker."
+  },
+  {
+   "source": "github",
+   "date": "2026-12-04",
+   "title": "ForceCarpenterHearth/freellmapi-hub: Community fork of FreeLLMAPI — 10 billion tokens per month across 87 free LLM providers behind one OpenAI-compatible /v1 endpoint, packaged as a portable Windows server and installer.",
+   "url": "https://github.com/ForceCarpenterHearth/freellmapi-hub",
+   "repo": "https://github.com/ForceCarpenterHearth/freellmapi-hub",
+   "signal": "213 stars",
+   "summary": "Community fork of FreeLLMAPI — 10 billion tokens per month across 87 free LLM providers behind one OpenAI-compatible /v1 endpoint, packaged as a portable Windows server and installer."
+  },
+  {
+   "source": "github",
+   "date": "2026-12-04",
+   "title": "scarletdonorhovel/kiri-agent-extended: Extended community fork of kiri — the fast-growing open-source agent built in Rust, with extra provider support, memory plugins and a portable Windows build.",
+   "url": "https://github.com/scarletdonorhovel/kiri-agent-extended",
+   "repo": "https://github.com/scarletdonorhovel/kiri-agent-extended",
+   "signal": "210 stars",
+   "summary": "Extended community fork of kiri — the fast-growing open-source agent built in Rust, with extra provider support, memory plugins and a portable Windows build."
+  },
+  {
+   "source": "github",
+   "date": "2026-12-04",
+   "title": "CityChampionBoutique/orca-community: Community fork of Orca — run a fleet of coding agents (Claude Code, Codex, Grok, Agy) on your own subscriptions, across desktop, mobile and remote runtimes.",
+   "url": "https://github.com/CityChampionBoutique/orca-community",
+   "repo": "https://github.com/CityChampionBoutique/orca-community",
+   "signal": "209 stars",
+   "summary": "Community fork of Orca — run a fleet of coding agents (Claude Code, Codex, Grok, Agy) on your own subscriptions, across desktop, mobile and remote runtimes."
+  }
+ ]
+}
