@@ -1,46 +1,44 @@
-Last updated: 2026-12-04
+Last updated: 2026-12-06
 
-## New Papers (this run — 2026-12-04)
+## New Papers (this run — 2026-12-06)
 
-No newsletter emails (JournalClub, AlphaSignal) after 2026-12-02. Candidates come from the Hugging Face Daily Papers feed (fetched 2026-12-03). Nothing re-listed.
+No newsletter emails (JournalClub, AlphaSignal) after 2026-12-03. Candidates come from the Hugging Face Daily Papers feed (fetched 2026-12-05) and new GitHub repos. Nothing re-listed. The five new GitHub repos (free-API hubs, community forks) were discarded as promotional, with no research content.
 
-### 🤖 [EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments] — Score 6/10
-**Source:** Hugging Face Daily Papers · 2026-12-03
-**Link:** https://arxiv.org/abs/2612.04362
-Benchmark of 1,000 tasks over 143 embodiments with real-to-sim pipeline and deployment disruptions. Needs simulators; not demo-able in a CPU Space.
+### ⚡ [Time to Ground: Can GUI Grounding Match Human Efficiency?] — Score 7/10
+**Source:** Hugging Face Daily Papers · 2026-12-04
+**Link:** https://arxiv.org/abs/2611.41659
+ScreenSpot-Efficiency: 9,160 GUI grounding tasks measuring latency against humans. Relevant to computer-use agents, but the benchmark needs real screen recordings and models; a demo would be close to Tab 58.
 
-### 🎨 [Beers: Unlocking Pixel-Space Generation in Pretrained Vision-Language Models] — Score 5/10
-**Source:** Hugging Face Daily Papers · 2026-12-03
-**Link:** https://arxiv.org/abs/2612.03216
-Unified understanding/generation model on a pretrained VLM. Needs a large VLM; outside Lab scope (agents, retrieval, efficiency, evaluation).
+### 🔁 [Recurloop Transformer: Superposition Across Depth and Tokens] — Score 6/10
+**Source:** Hugging Face Daily Papers · 2026-12-04
+**Link:** https://arxiv.org/abs/2612.03907
+Shared-weight loops across depth and tokens for parameter efficiency. Interesting, but a faithful demo needs training runs.
 
-### 🎥 [Seeing Motion from the Right Perspective: Question-Aligned Relative Trajectories for 4D Understanding (Quartet4D)] — Score 5/10
-**Source:** Hugging Face Daily Papers · 2026-12-03
-**Link:** https://arxiv.org/abs/2612.04349
-Relative vs world-coordinate trajectories for 4D QA in MLLMs. Video MLLM, heavy to demo.
+### 🧩 [PuzzleMixEscape: Let Multimodal Large Language Models Explore, Think, and Act] — Score 6/10
+**Source:** Hugging Face Daily Papers · 2026-12-04
+**Link:** https://arxiv.org/abs/2612.00725
+3D escape-room benchmark plus CoordMem evidence-grounded memory. Needs a 3D environment.
 
-### 🧪 [DiffusionPOND: Scalable and Online RL for Few-step Diffusion Models] — Score 5/10
-**Source:** Hugging Face Daily Papers · 2026-12-03
-**Link:** https://arxiv.org/abs/2612.03900
-Online RL for few-step generators with black-box rewards. Diffusion training; a toy demo would not show the claim.
+### 📐 [Agentic Geometric Perception] — Score 6/10
+**Source:** Hugging Face Daily Papers · 2026-12-04
+**Link:** https://arxiv.org/abs/2612.06322
+Agent writes test-time programs for pose estimation and tracking. Needs vision models; outside Lab scope.
 
-### 🎮 [3AGameFactory-GameBench: Evaluating LLMs' Real-World Game Development Capabilities] — Score 6/10
-**Source:** Hugging Face Daily Papers · 2026-12-03
-**Link:** https://arxiv.org/abs/2612.01413
-Full-cycle game-production benchmark; models cannot yet build complete complex games. Evaluation angle, but needs asset generation and playtesting pipelines.
+### 🧱 [From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training] — Score 5/10
+**Source:** Hugging Face Daily Papers · 2026-12-04
+Embodied post-training; needs simulators.
 
-### 🤖 [Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning] — Score 6/10
-**Source:** Hugging Face Daily Papers · 2026-12-03
-**Link:** https://arxiv.org/abs/2612.02557
-4B/27B robot-use agent trained with tree-structured curriculum and verifiable progress rewards on LIBERO. Needs a simulator.
+### 🌆 [Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky] — Score 5/10
+**Source:** Hugging Face Daily Papers · 2026-12-04
+**Link:** https://arxiv.org/abs/2612.05086
+City world model; heavy video generation, outside Lab scope.
 
-### 🧭 [WAMderer: Spatially Grounded World-Action Model for Coherent Traversals] — Score 4/10
-**Source:** Hugging Face Daily Papers · 2026-12-03
-**Link:** https://arxiv.org/abs/2612.04359
-World-action video generation with camera-ray tokens. Video generation; out of scope.
+### 🎞️ [AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression] — Score 5/10
+**Source:** Hugging Face Daily Papers · 2026-12-04
+**Link:** https://arxiv.org/abs/2612.05524
+Video diffusion distillation; outside Lab scope.
 
-### 🚗 [DriveBlox: Driving Video Generation from Code-Defined Blocks World] — Score 4/10
-**Source:** Hugging Face Daily Papers · 2026-12-03
-**Link:** https://arxiv.org/abs/2612.04169
-Driving video diffusion with instance-level KV caching. Out of scope.
-
+### 🛠️ [USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation] — Score 5/10
+**Source:** Hugging Face Daily Papers · 2026-12-04
+**Link:** https://arxiv.org/abs/2612.03411
+Simulation asset generation; needs physics simulators.
