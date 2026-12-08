@@ -1,5 +1,5 @@
 # INBOX — JournalClub.io Paper Scan
-Last updated: 2026-12-07
+Last updated: 2026-12-08
 
 
 
@@ -25,6 +25,52 @@ Last updated: 2026-12-07
 
 
 
+
+
+## New Papers (this run — 2026-12-08)
+
+No newsletter emails (JournalClub, AlphaSignal) after 2026-12-05. Candidates come from the Hugging Face Daily Papers and GitHub feeds (fetched 2026-12-08). Nothing re-listed.
+
+### 🤖 [ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments] — Score 8/10
+**Source:** Hugging Face Daily Papers · 2026-12-08
+**Link:** https://arxiv.org/abs/2612.04464
+Benchmark of 56 simulated company workdays (nine business systems, 15 simulated colleagues); a workday is solved only if all responsibilities are done and no prohibited action occurs. Best of 18 models solves 69.6%, 13 stay below 20%. Direct agent-evaluation relevance. Overlaps Tab 57 (Resolution Hypothesis) and Tab 61 (Freehand). **poc_idea:** simulate strict workday-level scoring vs per-task accuracy.
+**Implemented:** Yes — `hf-space/orgworld/` · Tab 62 in `hf-space/app.py` (2026-12-08)
+
+### ⚡ [MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale] — Score 7/10
+**Source:** Hugging Face Daily Papers · 2026-12-08
+**Link:** https://arxiv.org/abs/2612.07395
+Sparse attention co-designed with GPU arithmetic intensity (shared-KV MQA main branch) for real end-to-end speedups. Inference-efficiency relevance, but kernel-level.
+
+### 🎬 [CodeV: Taming Video Generation via Agentic Coding] — Score 5/10
+**Source:** Hugging Face Daily Papers · 2026-12-08
+**Link:** https://arxiv.org/abs/2612.07890
+Code-driven proxy generation plus diffusion for controllable video. Agentic angle is tangential.
+
+### 🌐 [Toward Social World Models: Emergent Stories and Playable Cinematic Worlds] — Score 5/10
+**Source:** Hugging Face Daily Papers · 2026-12-08
+**Link:** https://arxiv.org/abs/2611.35062
+Persistent multi-agent virtual societies (Zoooo-WM). Tangential.
+
+### 🎮 [PokéWorld: Training Video World Models for an Hours-Long Role-Playing Game] — Score 5/10
+**Source:** Hugging Face Daily Papers · 2026-12-08
+**Link:** https://arxiv.org/abs/2612.07628
+Video world models and long-history consistency benchmark (PokéLogic). Tangential.
+
+### 🎬 [Inverse VFX: Recovering Executable Effect Trees from Text and Video] — Score 4/10
+**Source:** Hugging Face Daily Papers · 2026-12-08
+**Link:** https://arxiv.org/abs/2612.03822
+Effect-tree program recovery for game VFX. Not core AI engineering.
+
+### 🖼️ [The True Teacher Is Data: Matching Diffusion Rollouts to Data Distributions] — Score 4/10
+**Source:** Hugging Face Daily Papers · 2026-12-08
+**Link:** https://arxiv.org/abs/2612.05783
+Diffusion post-training (DaRo). No LLM angle.
+
+### 🧰 [liebridunin1973/meshmuse: AI assistant and MCP bridge for Blender] — Score 3/10
+**Source:** GitHub new repos · 2026-12-08
+**Link:** https://github.com/liebridunin1973/meshmuse
+Blender MCP bridge; domain-specific.
 
 ## New Papers (this run — 2026-12-07)
 
