@@ -9223,6 +9223,43 @@ with gr.Blocks(title="Vector Ridge Lab — POC demos", theme=LAB_THEME, css=LAB_
                 "---\n**Applicable to:** agent harness design, tool-use loops, budget-aware agents. "
                 "Related to Tab 14 (Self-Harness) and Tab 53 (MemoryTax). Illustration only."
             )
+        with poc_tab("ORGWorld: why an all-or-nothing workday exposes unreliable agents"):
+            gr.Markdown(
+                "## ORGWorld: why an all-or-nothing workday exposes unreliable agents\n"
+                "*Source: Hugging Face Daily Papers · 2026-12-08 · Score 8/10*\n\n"
+                "The paper introduces a benchmark of 56 simulated company workdays where an agent is scored as "
+                "solved only if every responsibility is done and no prohibited action occurs. Its best model "
+                "solves 69.6% of workdays. This demo uses a toy Monte Carlo simulation, not the paper's "
+                "environments or models, to show why strict scoring sits far below per-task accuracy."
+            )
+            with gr.Tabs():
+                with gr.Tab("Findings"):
+                    from orgworld import FINDINGS as OW_CARDS
+                    for card in OW_CARDS:
+                        gr.Markdown(f"### {card['name']}\n\n{card['body']}")
+                with gr.Tab("Workday Simulator"):
+                    from orgworld import simulate as ow_simulate
+                    with gr.Row():
+                        ow_p = gr.Number(value=0.95, label="Per-responsibility success probability")
+                        ow_k = gr.Number(value=12, label="Responsibilities per workday")
+                        ow_v = gr.Number(value=0.02, label="Prohibited-action chance per responsibility")
+                    with gr.Row():
+                        ow_n = gr.Number(value=2000, label="Simulated workdays")
+                        ow_s = gr.Number(value=0, label="Seed")
+                    ow_btn = gr.Button("Simulate")
+                    ow_txt = gr.Markdown()
+                    ow_tbl = gr.Dataframe(value=[], headers=["Responsibilities", "Per-task accuracy", "Partial credit", "Strict solve rate"],
+                                          interactive=False)
+                    ow_btn.click(lambda p, k, v, n, s: ow_simulate(p, k, v, n, s), [ow_p, ow_k, ow_v, ow_n, ow_s], [ow_txt, ow_tbl])
+                with gr.Tab("Implementation Patterns"):
+                    from orgworld import IMPL_PATTERNS as OW_PATTERNS
+                    for p_ in OW_PATTERNS:
+                        gr.Markdown(f"#### {p_['name']}\n\n{p_['description']}")
+                        gr.Code(value=p_["code"], language="python", label=p_["name"])
+            gr.Markdown(
+                "---\n**Applicable to:** agent evaluation, reliability measurement, guardrail checks. "
+                "Related to Tab 57 (Resolution Hypothesis) and Tab 61 (Freehand). Illustration only."
+            )
 
     wire_navigation(demo, region_dd, poc_dd, poc_tabs)
 
