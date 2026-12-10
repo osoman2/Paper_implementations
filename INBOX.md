@@ -1,5 +1,5 @@
 # INBOX — JournalClub.io Paper Scan
-Last updated: 2026-12-08
+Last updated: 2026-12-10
 
 
 
@@ -26,6 +26,57 @@ Last updated: 2026-12-08
 
 
 
+
+
+## New Papers (this run — 2026-12-10)
+
+No newsletter emails (JournalClub, AlphaSignal) after 2026-12-08. Candidates come from the Hugging Face Daily Papers and GitHub feeds (fetched 2026-12-10). Nothing re-listed.
+
+### 🧪 [RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research] — Score 8/10
+**Source:** Hugging Face Daily Papers · 2026-12-09
+**Link:** https://arxiv.org/abs/2612.12838
+Benchmark of 80 executable research tasks (35 public, 45 private) where an agent improves a working method and a separate verifier scores it once on hidden inputs; 19 model-harness systems, best mean 48.7/100, every system drops on hidden inputs. Direct agent-evaluation relevance (visible vs hidden generalization). Overlaps Tab 37 (Dream-RSI) and Tab 62 (ORGWorld). **poc_idea:** simulate an improvement loop that overfits the visible set and show the visible-vs-hidden gap
+**Implemented:** Yes — `hf-space/rsi_exam/` · Tab 63 in `hf-space/app.py` (2026-12-10)
+
+### 🎓 [ECOS: Exploration-Calibrated On-Policy Self-Distillation] — Score 7/10
+**Source:** Hugging Face Daily Papers · 2026-12-09
+**Link:** https://arxiv.org/abs/2612.09310
+Calibrates extrapolated on-policy self-distillation targets to control generation entropy; better cross-seed stability. Training-side; overlaps Tab 60 (Privileged On-Policy Distillation).
+
+### 🛡️ [Armil: Verifiable Recursive Self-Improvement of AI Infrastructure] — Score 7/10
+**Source:** Hugging Face Daily Papers · 2026-12-09
+**Link:** https://arxiv.org/abs/2612.11567
+Independent verification and promotion of a model's own execution-stack optimizations to avoid silent numerical faults. Relevant to agent safety and inference; overlaps RSI work (Tab 37).
+
+### 🖼️ [TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images] — Score 6/10
+**Source:** Hugging Face Daily Papers · 2026-12-10
+**Link:** https://arxiv.org/abs/2612.13699
+Think-with-multiple-images benchmark for tool use across images. Multimodal agent angle, narrower.
+
+### 📉 [Quantization Everywhere with Rotated Fourier Surrogate] — Score 6/10
+**Source:** Hugging Face Daily Papers · 2026-12-09
+**Link:** https://arxiv.org/abs/2612.00568
+Replaces the straight-through estimator with a Fourier-based gradient surrogate for quantization-aware training. Efficiency relevance, training-side.
+
+### 🎙️ [Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model] — Score 6/10
+**Source:** Hugging Face Daily Papers · 2026-12-09
+**Link:** https://arxiv.org/abs/2612.12517
+Full-duplex voice model that reasons privately while speaking clause by clause. Voice-specific.
+
+### 🧮 [ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of Benchmaxxing in Post-Training] — Score 5/10
+**Source:** Hugging Face Daily Papers · 2026-12-09
+**Link:** https://arxiv.org/abs/2612.09708
+Open 27B post-training study; useful lessons on benchmark-driven training but model-release oriented.
+
+### 🧊 [Code Any Shape: Feedforward 3D Program Generation from a Single Image] — Score 4/10
+**Source:** Hugging Face Daily Papers · 2026-12-09
+**Link:** https://arxiv.org/abs/2612.11712
+Image-to-3D-program VLM. Not AI-engineering core.
+
+### 🏙️ [MetroMesh: City Mesh Generation from Sparse Aerial Views via Geometry-Anchored Masked Voxel Completion] — Score 3/10
+**Source:** Hugging Face Daily Papers · 2026-12-09
+**Link:** https://arxiv.org/abs/2612.13005
+City mesh reconstruction. Not relevant.
 
 ## New Papers (this run — 2026-12-08)
 

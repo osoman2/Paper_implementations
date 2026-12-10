@@ -9260,6 +9260,41 @@ with gr.Blocks(title="Vector Ridge Lab — POC demos", theme=LAB_THEME, css=LAB_
                 "---\n**Applicable to:** agent evaluation, reliability measurement, guardrail checks. "
                 "Related to Tab 57 (Resolution Hypothesis) and Tab 61 (Freehand). Illustration only."
             )
+        with poc_tab("RSI-Exam: why a visible-set gain is not an improvement"):
+            gr.Markdown(
+                "## RSI-Exam: why a visible-set gain is not an improvement\n"
+                "*Source: Hugging Face Daily Papers · 2026-12-09 · Score 8/10*\n\n"
+                "The paper introduces 80 executable research tasks where an agent improves a working method "
+                "using a self-check on visible inputs, and a separate verifier scores it once on hidden inputs. "
+                "Every one of 19 evaluated systems scores lower on hidden inputs. This demo uses a toy hill-climbing "
+                "simulation, not the paper's tasks or models, to show how a visible-only gain can drift from the hidden score."
+            )
+            with gr.Tabs():
+                with gr.Tab("Findings"):
+                    from rsi_exam import FINDINGS as RX_CARDS
+                    for card in RX_CARDS:
+                        gr.Markdown(f"### {card['name']}\n\n{card['body']}")
+                with gr.Tab("Overfit Simulator"):
+                    from rsi_exam import simulate as rx_simulate
+                    with gr.Row():
+                        rx_r = gr.Number(value=30, label="Improvement rounds")
+                        rx_v = gr.Number(value=10, label="Visible inputs")
+                        rx_z = gr.Number(value=1.0, label="Visible-set noise")
+                        rx_s = gr.Number(value=0, label="Seed")
+                    rx_btn = gr.Button("Simulate")
+                    rx_txt = gr.Markdown()
+                    rx_tbl = gr.Dataframe(value=[], headers=["Round", "Visible gain %", "Hidden gain %", "Gap (points)"],
+                                          interactive=False)
+                    rx_btn.click(lambda r, v, z, s: rx_simulate(r, v, z, s), [rx_r, rx_v, rx_z, rx_s], [rx_txt, rx_tbl])
+                with gr.Tab("Implementation Patterns"):
+                    from rsi_exam import IMPL_PATTERNS as RX_PATTERNS
+                    for p_ in RX_PATTERNS:
+                        gr.Markdown(f"#### {p_['name']}\n\n{p_['description']}")
+                        gr.Code(value=p_["code"], language="python", label=p_["name"])
+            gr.Markdown(
+                "---\n**Applicable to:** agent evaluation, self-improving agents, generalization checks. "
+                "Related to Tab 37 (Dream-RSI) and Tab 62 (ORGWorld). Illustration only."
+            )
 
     wire_navigation(demo, region_dd, poc_dd, poc_tabs)
 
