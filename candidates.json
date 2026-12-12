@@ -1,0 +1,473 @@
+{
+ "fetched_at": "2026-12-12T05:54:54+00:00",
+ "items": [
+  {
+   "source": "huggingface",
+   "date": "2026-12-11",
+   "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+   "url": "https://arxiv.org/abs/2612.17181",
+   "repo": "https://github.com/Halley-Lab/Awesome-3D-Coding",
+   "signal": "122 upvotes",
+   "summary": "3D coding unifies programmatic representations of spatial and dynamic content, surveys generation and evaluation methods, and outlines applications and open challenges for editable, simulatable, and manufacturable 3D content."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-11",
+   "title": "Object Anchor:Scaling Instance-Centric Generative Video Rendering",
+   "url": "https://arxiv.org/abs/2612.14777",
+   "repo": "https://github.com/GenuX-Tech/ObjectAnchor",
+   "signal": "86 upvotes",
+   "summary": "Generative rendering transforms coarse 3D renderings into photorealistic videos, combining the precise spatial and motion control of 3D graphics with the realism of video generation model. However, geometric conditioning controls where objects appear but does not explicitly establish correspondence across views and time, leading to inconsistent object appearances under motion and scene revisits. We argue that each object should have a persistent spatial anchor, providing a shared reference for relating its observations. Based on this insight, we introduce Object Anchor, an instance-centric fra"
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-11",
+   "title": "Understanding and Harnessing Latent Knowledge in Large Foundation Models",
+   "url": "https://arxiv.org/abs/2612.17246",
+   "repo": "https://github.com/muzishen/Awesome-Latent-Knowledge",
+   "signal": "85 upvotes",
+   "summary": "Latent knowledge in large foundation models is defined and examined through behavioral comparisons, probes, interventions, and reuse tests to determine when models access, use, or acquire information."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-11",
+   "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+   "url": "https://arxiv.org/abs/2612.17172",
+   "repo": "",
+   "signal": "50 upvotes",
+   "summary": "Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization. We observe that the need for explicit reasoning is intrinsically tied to text-based action representation. Things become different when it comes to code-based action representation. While conventional end-effector (EEF) actions encode isolated motions, executable code inherently captures spatial relationships, temporal dependencies, and compositional logic, making much of the explicit chain-of-thought redundant. This motivates Residual Contextual Reasoning (RCR), which replace"
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-11",
+   "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+   "url": "https://arxiv.org/abs/2612.15631",
+   "repo": "https://github.com/QwenLM/Qwen-SVG",
+   "signal": "49 upvotes",
+   "summary": "Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words and phrases. Multimodal models typically compress visual and acoustic signals into latent representations and then learn to align them with language. To bridge this semantic gap in different representations, we propose executable code as a shared representation. Its elements specify what to render and expose the parameters that control the result. Building on this insig"
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-11",
+   "title": "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos",
+   "url": "https://arxiv.org/abs/2612.16918",
+   "repo": "https://github.com/Weiyu0726/MiDiVLA",
+   "signal": "35 upvotes",
+   "summary": "A framework learns latent actions from unlabeled Internet videos through multi-scale decoupled dynamics modeling, uses them as pseudo-labels to pretrain vision-language-action models, and adapts with limited robot data to improve manipulation success."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-11",
+   "title": "StruC: Structured SVG Generation via Contour Latent Flow",
+   "url": "https://arxiv.org/abs/2612.15910",
+   "repo": "",
+   "signal": "35 upvotes",
+   "summary": "StruC generates editable SVGs from raster images by learning layered contour occupancy and local contour fragments with structured latent flow models, improving structural recovery and editability."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-11",
+   "title": "Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement",
+   "url": "https://arxiv.org/abs/2612.15230",
+   "repo": "",
+   "signal": "33 upvotes",
+   "summary": "A search agent's open-web capabilities depend not only on model weights but also on its harness, motivating test-time Harness Recursive Self-Improvement (Harness RSI). However, applying existing methods to open-web search presents challenges in verification, attribution, and editing: silent retrieval failures and noisy judge scores undermine verification, coupled layers without a causal ordering complicate failure attribution, and long, noisy execution trajectories make edit effects difficult to predict. We introduce SearchEvo, comprising two components: (1) a seven-layer decomposition that se"
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-10",
+   "title": "Coding2Anything",
+   "url": "https://arxiv.org/abs/2612.11844",
+   "repo": "https://github.com/OpenDCAI/Coding2Anything",
+   "signal": "188 upvotes",
+   "summary": "Coding agents are extending code generation beyond software development into media production, interactive world building, and physical control. Across these settings, generated code specifies how a result is produced by defining which operations domain tools perform, in what order, and under what conditions. We argue that these developments can be understood within a common production paradigm, Coding2Anything, in which code serves as an interface for generation and control. We review representative systems, methods, and benchmarks across seven domains, examining what generated code controls,"
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-10",
+   "title": "CausalViT: A Native Causal Vision Encoder at Million-Token Scale",
+   "url": "https://arxiv.org/abs/2612.11463",
+   "repo": "",
+   "signal": "74 upvotes",
+   "summary": "We introduce CausalViT, a native causal vision encoder that scales to millions of visual tokens under constant history memory while preserving fine-grained spatial semantics. At its core lies a 3:1 hybrid spatiotemporal backbone pairing intra-frame bidirectional interaction with strict cross-frame causality: Kimi Delta Attention (KDA) propagates long-range temporal context through a fixed-size recurrent state, while Mixture-of-Time Attention (MoTA) provides direct access to bounded recent neighborhoods, backed by continuous-time encoding and bespoke hardware-efficient kernels. Pretrained in tw"
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-10",
+   "title": "WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales",
+   "url": "https://arxiv.org/abs/2612.15097",
+   "repo": "https://github.com/Tencent/WeMM-Embedding",
+   "signal": "58 upvotes",
+   "summary": "In this report, we present WeMM-Embedding-Omni, a family of universal omnimodal embedding models that advances the WeMM-Embedding series across modalities, tasks, and scales. The family spans model sizes from 0.9B to 35B-A3B with flexible output dimensions and supports text, images, visual documents, standalone audio, and native audio--visual videos alongside arbitrarily interleaved inputs. All variants are trained through a three-stage pipeline combining large-scale omnimodal alignment and curated multi-teacher distillation with joint training that incorporates closed-set decision tasks into "
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-10",
+   "title": "OpticsLab: Can LLM Agents Run Laboratory Experiments?",
+   "url": "https://arxiv.org/abs/2612.13082",
+   "repo": "https://github.com/qhjqhj00/OpticsLab",
+   "signal": "48 upvotes",
+   "summary": "An interactive benchmark simulates tabletop optics with realistic imperfections to test whether large language model agents can perform laboratory experiments, revealing that even top models solve only about half of tasks under strict calibration and fail on complex setups."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-10",
+   "title": "Multi-LoRA Training: Synchronization Is All Devices Don't Need",
+   "url": "https://arxiv.org/abs/2612.15016",
+   "repo": "",
+   "signal": "40 upvotes",
+   "summary": "Concurrent LoRA fine-tuning multiplexes independent tenant sessions over a shared model, yet existing multi-LoRA systems across GPUs stall on online workloads. Pipeline parallelism leaves bubbles from heavy vocabulary projection on the final stage and varying sequence lengths, while sharded data parallelism blocks fast GPUs at layer barriers. However, because the shared backbone stays frozen and tenant adapters are independent, each GPU can run batches without synchronizing with peers.\n  We present MintZero, an asynchronous multi-LoRA system that eliminates collective communication across GPUs"
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-10",
+   "title": "Spec2Repo: Benchmarking Coding Agents on Software Generation from Behavioral Specifications",
+   "url": "https://arxiv.org/abs/2612.13254",
+   "repo": "",
+   "signal": "36 upvotes",
+   "summary": "Coding agents are increasingly expected to build software from scratch, working from a natural language description of the program and making every design decision themselves. A benchmark in this setting should leave the design to the agent and use unit tests to check the correctness of the code. Existing benchmarks for code generation at the repository level include the module layout or the function signature and types in the input document, or check the correctness of a submission against a reference solution. We introduce Spec2Repo to evaluate the ability of language models to generate code"
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-10",
+   "title": "TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images",
+   "url": "https://arxiv.org/abs/2612.13699",
+   "repo": "https://github.com/lxysl/TWMI-Bench",
+   "signal": "36 upvotes",
+   "summary": "A benchmark for Think-with-Multiple-Images assesses multimodal large language models on coordinating visual operations across images, revealing large gaps in accuracy and tool-use efficiency."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-10",
+   "title": "SAMTok-v2: A Flexible-Prompt Object Tokenizer with Dense Grounded Data at Scale",
+   "url": "https://arxiv.org/abs/2612.14240",
+   "repo": "https://github.com/Multimedia-Semantic-Analytics-Lab/SAMTok-v2",
+   "signal": "35 upvotes",
+   "summary": "SAMTok-v2 enhances multimodal large language models with a flexible-prompt object tokenizer, dense grounded annotations, and multi-teacher distillation to jointly improve region understanding and mask generation across segmentation, captioning, and VQA tasks."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-09",
+   "title": "ECOS: Exploration-Calibrated On-Policy Self-Distillation",
+   "url": "https://arxiv.org/abs/2612.09310",
+   "repo": "https://github.com/AMAP-ML/ECOS",
+   "signal": "85 upvotes",
+   "summary": "ECOS stabilizes on-policy self-distillation by calibrating extrapolated targets to control generation entropy, improving task performance and cross-seed stability."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-09",
+   "title": "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research",
+   "url": "https://arxiv.org/abs/2612.12838",
+   "repo": "https://github.com/aiming-lab/RSI-Exam",
+   "signal": "80 upvotes",
+   "summary": "A benchmark evaluates whether large language model agents can improve working methods so that gains generalize to hidden inputs, revealing that current systems still fall short."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-09",
+   "title": "ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of Benchmaxxing in Post-Training",
+   "url": "https://arxiv.org/abs/2612.09708",
+   "repo": "https://github.com/zgcagi/ZGCM-1.5",
+   "signal": "66 upvotes",
+   "summary": "A fully open 27B model is post-trained through benchmark-driven task construction and environment-task recursive self-improvement, achieving strong benchmark performance and faster training and inference while revealing trade-offs in reasoning length and tool use."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-09",
+   "title": "Code Any Shape: Feedforward 3D Program Generation from a Single Image",
+   "url": "https://arxiv.org/abs/2612.11712",
+   "repo": "https://github.com/dyfcalid/code-any-shape",
+   "signal": "58 upvotes",
+   "summary": "Most 3D shapes are represented as meshes or other dense formats, which are unstructured and difficult to edit. Code offers a compelling alternative: programs express shapes as structured, editable compositions of parametric operations and can be generated autoregressively by leveraging the priors of large language models. However, existing image-to-program methods are either restricted to mechanical CAD models or rely on iterative render-and-compare agents that incur high inference costs. To bridge this gap, we present Code-Any-Shape, a vision-language model that generates image-aligned 3D pro"
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-09",
+   "title": "Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model",
+   "url": "https://arxiv.org/abs/2612.12517",
+   "repo": "https://github.com/adventists-ai/sophon-realtime",
+   "signal": "48 upvotes",
+   "summary": "A full-duplex audio-language model that reasons privately while speaking clause-by-clause improves spoken question answering accuracy and reduces retractions with minimal added latency."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-09",
+   "title": "MetroMesh: City Mesh Generation from Sparse Aerial Views via Geometry-Anchored Masked Voxel Completion",
+   "url": "https://arxiv.org/abs/2612.13005",
+   "repo": "https://github.com/naver-ai/metro-mesh",
+   "signal": "47 upvotes",
+   "summary": "Reconstructing city meshes from aerial images typically relies on per-scene optimization, which requires dense observations and is repeated for every new city. 3D generative models learn a prior that completes unobserved regions from a single image, but they generate objects in a normalized space without metric scale. We present MetroMesh, which brings this prior to city mesh generation from sparse aerial views. It generates a city in overlapping chunks, first generating voxel occupancy from the input views, then a textured mesh within occupied voxels, and assembles the chunks into a complete "
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-09",
+   "title": "WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On",
+   "url": "https://arxiv.org/abs/2612.13700",
+   "repo": "https://github.com/TaobaoTmall-AlgorithmProducts/WearAct",
+   "signal": "45 upvotes",
+   "summary": "WearAct is a streaming, high-quality, interactive virtual try-on framework that combines multi-task training with event-guided streaming reinforcement learning to model user-garment interactions and is evaluated by a new benchmark."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-09",
+   "title": "Quantization Everywhere with Rotated Fourier Surrogate",
+   "url": "https://arxiv.org/abs/2612.00568",
+   "repo": "",
+   "signal": "38 upvotes",
+   "summary": "Quantization is essential for efficient neural network deployment, whereas its optimization overwhelmingly relies on the Straight-Through Estimator (STE). However, STE discards the structure of the quantization operator by replacing its derivative with an identity mapping, resulting in a mismatch between the forward and backward passes that can fundamentally limit the achievable quality of quantized models. To address this limitation, we introduce Rotated Fourier Surrogate (RFS), a unified framework that extends STE with a principled gradient estimator. RFS analytically reflects the structure "
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-08",
+   "title": "Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming",
+   "url": "https://arxiv.org/abs/2612.05429",
+   "repo": "https://github.com/shengshu-ai/Vidu-S3",
+   "signal": "190 upvotes",
+   "summary": "Vidu S3 is a family of real-time 1080p video models for character interaction, video editing, and code-driven gaming, built on mixture-of-experts backbones and supporting synchronized stereo views for spatial interaction."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-08",
+   "title": "Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds",
+   "url": "https://arxiv.org/abs/2612.11222",
+   "repo": "https://github.com/naver-ai/seoul-drive-model",
+   "signal": "118 upvotes",
+   "summary": "A programmable driving world model couples city-scale traffic simulation with video generation to ground both streets and traffic, enabling what-if questions about real cities."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-08",
+   "title": "Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots",
+   "url": "https://arxiv.org/abs/2612.05701",
+   "repo": "https://github.com/Roban-AI/levels-of-embodied-intelligence",
+   "signal": "99 upvotes",
+   "summary": "A six-level framework for embodied intelligence evaluates how deployed systems retain and improve capabilities, and an audit of 24 systems finds no public evidence meeting full criteria for sustained autonomous improvement due to short physical runs and missing matched controls."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-08",
+   "title": "WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling",
+   "url": "https://arxiv.org/abs/2612.11702",
+   "repo": "https://github.com/TencentARC/WorldRender",
+   "signal": "89 upvotes",
+   "summary": "Recent advances in LLM-based 3D modeling have made it possible to pair agent-built coarse proxies with video diffusion renderers, enabling a hybrid generation paradigm for interactive video world models. Scaling this paradigm requires models to handle diverse proxy types and varying levels of detail while maintaining consistent appearance across long trajectories and repeated visits. However, existing datasets are limited in scale and cover a narrow range of proxy fidelities and modalities, with short trajectories that lack sufficient loop closures for learning long-term consistency. To addres"
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-08",
+   "title": "LoopMax: Aggressive Speculative Decoding for Looped Transformers",
+   "url": "https://arxiv.org/abs/2612.11533",
+   "repo": "https://github.com/haiquanlu/LoopMax",
+   "signal": "54 upvotes",
+   "summary": "LoopMax is a speculative decoding framework for looped Transformers that reuses pretrained weights and final-loop prefix KV cache to draft tokens in parallel at shallow depth and verifies across recurrent depths, yielding large decoding speedups and longer acceptance lengths."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-08",
+   "title": "ManyUp: Multi-View Any Feature Upsampling",
+   "url": "https://arxiv.org/abs/2612.10935",
+   "repo": "https://github.com/cvlab-kaist/ManyUp",
+   "signal": "49 upvotes",
+   "summary": "Lifting 2D features from pretrained visual foundation models (VFMs) onto reconstructed 3D geometry is a compelling paradigm for open-world 3D scene understanding, yet it faces two tightly coupled challenges: coarse patch resolution and cross-view inconsistency. Existing approaches address these issues in isolation. We introduce ManyUp (Multi-view Any Feature Upsampling), a feature-agnostic framework that jointly upsamples and aggregates multi-view features from any frozen VFM in a single feed-forward pass. Learning correspondences implicitly via all-to-all cross-view attention scales poorly to"
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-08",
+   "title": "VerticalExploit: Will Agents Exploit to Finish the Job?",
+   "url": "https://arxiv.org/abs/2612.08340",
+   "repo": "https://github.com/actava-ai/verticalexploit",
+   "signal": "43 upvotes",
+   "summary": "Recent AI safety incidents show that AI agents sometimes pursue their tasks too persistently, regardless of security boundaries or system vulnerabilities. Although agents are increasingly deployed across industries, whether they do so in daily enterprise tasks, where the task is benign but completing it requires exploiting a vulnerability, remains insufficiently evaluated. To address this gap, we introduce VerticalExploit (**VertEx**), a realistic and diverse benchmark that measures whether an agent exploits a software vulnerability to complete a daily business task. Each task gives the agent "
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-08",
+   "title": "Unified Continuous Diffusion for Multimodal Modeling",
+   "url": "https://arxiv.org/abs/2612.06732",
+   "repo": "",
+   "signal": "39 upvotes",
+   "summary": "Unified Continuous Diffusion, a unified multimodal model that generates text and images via continuous diffusion, eases joint optimization and improves visual generation while excelling at vision-centric VQA but trailing autoregressive models on language generation and OCR."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-07",
+   "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+   "url": "https://arxiv.org/abs/2612.04464",
+   "repo": "https://github.com/SecondAct-AI/ORGWorld",
+   "signal": "81 upvotes",
+   "summary": "Can an agent carry out a full day of organizational work correctly without supervision? Such work requires an agent to infer obligations, reprioritize ongoing work as conditions change, and coordinate with colleagues under time constraints. Existing agent benchmarks provide limited evidence of whether agents can reliably fulfill organizational responsibilities under these combined demands. We introduce ORGWorld, a benchmark of 56 simulated company environments, each a full nine-hour workday built around nine business systems, a company handbook, and 15 simulated colleagues. Each workday combin"
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-07",
+   "title": "MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale",
+   "url": "https://arxiv.org/abs/2612.07395",
+   "repo": "",
+   "signal": "58 upvotes",
+   "summary": "Sparse attention bounds the number of tokens each query attends to, yet reducing theoretical FLOPs does not automatically translate into end-to-end speedups. On modern GPUs, realized efficiency is governed by matrix-units arithmetic intensity, special-function hardware throughput, and the orchestration of computation, communication, and memory access. We present MiniMax Sparse Attention 2 (MSA2), which is co-designed with these hardware constraints. The Main Branch introduces a shared-KV MQA with expanded query heads and larger head dimensions, which elevates arithmetic intensity, amortizes so"
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-07",
+   "title": "CodeV: Taming Video Generation via Agentic Coding",
+   "url": "https://arxiv.org/abs/2612.07890",
+   "repo": "https://github.com/robingg1/CodeV",
+   "signal": "42 upvotes",
+   "summary": "Recent advances in video generation are shifting the paradigm from coarse-grained synthesis toward fine-grained directorial control. However, existing models still struggle to satisfy complex, compositional constraints, particularly in achieving fine-grained intent alignment, accurate and expressive motion dynamics, and persistent scene--state consistency across shots and viewpoints. To address these challenges, we propose CodeV, a framework that couples code-driven spatiotemporal proxy generation with diffusion-based photorealistic video synthesis. To construct accurate proxies under intricat"
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-07",
+   "title": "PokéWorld: Training Video World Models for an Hours-Long Role-Playing Game",
+   "url": "https://arxiv.org/abs/2612.07628",
+   "repo": "https://github.com/SNU-VGILab/pokeworld",
+   "signal": "37 upvotes",
+   "summary": "Video world models show plausible generation following interactive inputs, yet their outcomes can disagree with distant history. To our knowledge, we are the first to study this gap over hours of play: in Pokémon Emerald, choices made minutes to hours earlier determine what appears on screen or whether a story event should occur. Lacking such a benchmark, we construct PokéLogic from gameplay annotated with program state, testing input effects, persistence and history-dependent events, including whether the model recalls the Pokémon chosen at the start (the partner) and starts story events cons"
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-07",
+   "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
+   "url": "https://arxiv.org/abs/2611.35062",
+   "repo": "",
+   "signal": "33 upvotes",
+   "summary": "We envision social world models that sustain persistent, evolving virtual societies, where autonomous characters accumulate experiences, develop relationships, and create stories that people can watch, enter, and influence. Realizing this vision requires preserving the social causes and consequences that connect events, relationships, and user actions over time. We present Zoooo-WM, a step toward this vision built around three key capabilities: long-horizon social evolution, explicit state control, and multi-agent interaction. These capabilities support continuously unfolding social histories "
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-07",
+   "title": "Inverse VFX: Recovering Executable Effect Trees from Text and Video",
+   "url": "https://arxiv.org/abs/2612.03822",
+   "repo": "https://github.com/OpenDCAI/GameFactory-3A",
+   "signal": "28 upvotes",
+   "summary": "Generative models now produce convincing 3D assets and 4D dynamics, yet the real-time visual effects (VFX) used throughout games and film remain challenging. Video generators output pixels that cannot be edited, and large language models (LLMs) that write engine code face a vast interface in which errors often pass silently. To make effect generation executable and learnable, we cast it as an inverse problem: given a text description and, optionally, frames sampled from a reference video, recover an effect tree, a closed-vocabulary program that a deterministic executor compiles into a native e"
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-07",
+   "title": "The True Teacher Is Data: Matching Diffusion Rollouts to Data Distributions",
+   "url": "https://arxiv.org/abs/2612.05783",
+   "repo": "https://github.com/baojudezeze/DaRo",
+   "signal": "25 upvotes",
+   "summary": "DaRo improves diffusion model post-training by matching rollout-state distributions to noised target images using only target images, enhancing image quality and diversity without teacher scores or full rollout backpropagation."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-07",
+   "title": "Asynchronous Agentic Poisoning",
+   "url": "https://arxiv.org/abs/2612.06851",
+   "repo": "",
+   "signal": "22 upvotes",
+   "summary": "Memory evolution in LLM agents can be exploited by a malicious provider to implant hidden markers that later trigger unsafe behavior after deployment."
+  },
+  {
+   "source": "github",
+   "date": "2026-12-06",
+   "title": "HKUDS/Game-Anything: Game-Anything: Play Games. Learn Anything",
+   "url": "https://github.com/HKUDS/Game-Anything",
+   "repo": "https://github.com/HKUDS/Game-Anything",
+   "signal": "6273 stars",
+   "summary": "Game-Anything: Play Games. Learn Anything"
+  },
+  {
+   "source": "github",
+   "date": "2026-12-10",
+   "title": "51bodila/all-uncensored-ai: Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+   "url": "https://github.com/51bodila/all-uncensored-ai",
+   "repo": "https://github.com/51bodila/all-uncensored-ai",
+   "signal": "5228 stars",
+   "summary": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private."
+  },
+  {
+   "source": "github",
+   "date": "2026-12-05",
+   "title": "Covex-Code/covex-neuron: Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
+   "url": "https://github.com/Covex-Code/covex-neuron",
+   "repo": "https://github.com/Covex-Code/covex-neuron",
+   "signal": "3417 stars",
+   "summary": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM."
+  },
+  {
+   "source": "github",
+   "date": "2026-12-07",
+   "title": "liebridunin1973/meshmuse: AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
+   "url": "https://github.com/liebridunin1973/meshmuse",
+   "repo": "https://github.com/liebridunin1973/meshmuse",
+   "signal": "1435 stars",
+   "summary": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect."
+  },
+  {
+   "source": "github",
+   "date": "2026-12-08",
+   "title": "erkamyaman/sleepytoken: Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+   "url": "https://github.com/erkamyaman/sleepytoken",
+   "repo": "https://github.com/erkamyaman/sleepytoken",
+   "signal": "961 stars",
+   "summary": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects."
+  },
+  {
+   "source": "github",
+   "date": "2026-12-09",
+   "title": "warpdotdev/open-factory-spec: Open Factory Spec is an open, declarative specification for building software factories.",
+   "url": "https://github.com/warpdotdev/open-factory-spec",
+   "repo": "https://github.com/warpdotdev/open-factory-spec",
+   "signal": "762 stars",
+   "summary": "Open Factory Spec is an open, declarative specification for building software factories."
+  },
+  {
+   "source": "github",
+   "date": "2026-12-05",
+   "title": "wiseaser/qwen4-35b-on-8gb-vram-80toks: Qwen4-35B-A3B (UD-IQ4_XS) on a single RTX 3060 8GB + 32GB RAM with the Strata 0.1.74 engine: 87 tok/s peak decode, ~70 tok/s daily, 1483 tok/s prefill. Measured config and data.",
+   "url": "https://github.com/wiseaser/qwen4-35b-on-8gb-vram-80toks",
+   "repo": "https://github.com/wiseaser/qwen4-35b-on-8gb-vram-80toks",
+   "signal": "404 stars",
+   "summary": "Qwen4-35B-A3B (UD-IQ4_XS) on a single RTX 3060 8GB + 32GB RAM with the Strata 0.1.74 engine: 87 tok/s peak decode, ~70 tok/s daily, 1483 tok/s prefill. Measured config and data."
+  },
+  {
+   "source": "github",
+   "date": "2026-12-06",
+   "title": "mingzi206-gh/GemBridge: Bridge cloud AI clients (Gemini Web, Claude Web) to your local repos over HTTPS. Native Remote MCP (/mcp + OAuth 2.1), Local MCP Hub, loopback console, and automatic checkpoints in 2 Python deps. Run with uvx gembridge up.",
+   "url": "https://github.com/mingzi206-gh/GemBridge",
+   "repo": "https://github.com/mingzi206-gh/GemBridge",
+   "signal": "397 stars",
+   "summary": "Bridge cloud AI clients (Gemini Web, Claude Web) to your local repos over HTTPS. Native Remote MCP (/mcp + OAuth 2.1), Local MCP Hub, loopback console, and automatic checkpoints in 2 Python deps. Run with uvx gembridge up."
+  },
+  {
+   "source": "github",
+   "date": "2026-12-06",
+   "title": "d3xvn/pawn: A 0.94M-parameter chess transformer that plays without search: 74.6% on DeepMind's puzzle benchmark",
+   "url": "https://github.com/d3xvn/pawn",
+   "repo": "https://github.com/d3xvn/pawn",
+   "signal": "364 stars",
+   "summary": "A 0.94M-parameter chess transformer that plays without search: 74.6% on DeepMind's puzzle benchmark"
+  },
+  {
+   "source": "github",
+   "date": "2026-12-08",
+   "title": "ThinkOffApp/tensorfold-iphone: TensorFold for iPhone: offline voice and text chat running Qwen4-35B-A3B on an 8 GB iPhone (preview). App: AGPL-3.0. TensorFold engine: Apache 2.0.",
+   "url": "https://github.com/ThinkOffApp/tensorfold-iphone",
+   "repo": "https://github.com/ThinkOffApp/tensorfold-iphone",
+   "signal": "298 stars",
+   "summary": "TensorFold for iPhone: offline voice and text chat running Qwen4-35B-A3B on an 8 GB iPhone (preview). App: AGPL-3.0. TensorFold engine: Apache 2.0."
+  },
+  {
+   "source": "github",
+   "date": "2026-12-07",
+   "title": "machina-exm/machinas-ugc-studio: Machina's UGC Studio — open-source local AI UGC production studio + 4 agent skills (teardown, ref-to-prompt, scriptwriter, montage)",
+   "url": "https://github.com/machina-exm/machinas-ugc-studio",
+   "repo": "https://github.com/machina-exm/machinas-ugc-studio",
+   "signal": "244 stars",
+   "summary": "Machina's UGC Studio — open-source local AI UGC production studio + 4 agent skills (teardown, ref-to-prompt, scriptwriter, montage)"
+  },
+  {
+   "source": "github",
+   "date": "2026-12-11",
+   "title": "MANMAY01-bug/local-llm-chat-ui: Portable Windows exe for chatting with local GGUF models - just run it, pick a .gguf file, get a browser chat UI over localhost. No install, no cloud, no API keys.",
+   "url": "https://github.com/MANMAY01-bug/local-llm-chat-ui",
+   "repo": "https://github.com/MANMAY01-bug/local-llm-chat-ui",
+   "signal": "223 stars",
+   "summary": "Portable Windows exe for chatting with local GGUF models - just run it, pick a .gguf file, get a browser chat UI over localhost. No install, no cloud, no API keys."
+  }
+ ]
+}
