@@ -1,5 +1,5 @@
 # INBOX — JournalClub.io Paper Scan
-Last updated: 2026-12-16
+Last updated: 2026-12-17
 
 
 
@@ -32,6 +32,64 @@ Last updated: 2026-12-16
 
 
 
+
+
+## New Papers (this run — 2026-12-17)
+
+### 🧪 [Thanks for Failing: Better Test-Time Search from Wrong Attempts (FLEx)] — Score 8/10
+**Source:** Hugging Face Daily Papers · 2026-12-15
+**Link:** https://arxiv.org/abs/2612.21487
+Training-free contrastive decoding (Failure Logit Extrapolation) that extrapolates the logit difference between independent and sequential sampling; solve@8 +3.3 over independent and +11.5 over sequential across 6 benchmarks and 8 models (4B-235B). Direct LLM inference and test-time scaling topic; related to Tab 37 (Dream-RSI) and Tab 54 (BestRand). **poc_idea:** toy answer-distribution simulator comparing independent, sequential and extrapolated sampling on solve@8 and answer diversity
+**Implemented:** Yes — `hf-space/flex_search/` · Tab 64 in `hf-space/app.py` (2026-12-17)
+
+### 🌀 Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation — Score 7/10
+**Source:** Hugging Face Daily Papers · 2026-12-16
+**Link:** https://arxiv.org/abs/2612.24800
+Dual-loop post-training where an evaluator (Sage Atlas) evolves independently of training feedback to avoid leakage and rubric gaming. Eval-design relevance; overlaps Tab 63 (RSI-Exam) and the CUA-SEE / EvalOpt backlog items. Below the bar for a separate demo.
+
+### 🗣️ AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue — Score 4/10
+**Source:** Hugging Face Daily Papers · 2026-12-16
+**Link:** https://arxiv.org/abs/2612.11004
+Full-duplex audio-visual dialogue benchmark. Speech and video modality; weak fit for the RAG/agents focus.
+
+### 🔬 Finding scientific opportunities for artificial intelligence — Score 4/10
+**Source:** Hugging Face Daily Papers · 2026-12-16
+**Link:** https://arxiv.org/abs/2612.23625
+AI Science Navigator mines literature for AI-ready research questions. Meta-science study, no engineering technique to demo.
+
+### 🖐️ Touch in the Loop: Hierarchical Visuo-Tactile World Action Models — Score 3/10
+**Source:** Hugging Face Daily Papers · 2026-12-16
+**Link:** https://arxiv.org/abs/2612.13532
+Robotics tactile manipulation. Out of scope.
+
+### 🎬 HiDream Video: Physical and Causal Intelligence from Native Generation to Agentic Worlds — Score 3/10
+**Source:** Hugging Face Daily Papers · 2026-12-15
+**Link:** https://arxiv.org/abs/2612.22396
+Video-generation model report. Not demoable offline.
+
+### 🏠 MobileRUA: An Agent Framework for Household Mobile Manipulation — Score 3/10
+**Source:** Hugging Face Daily Papers · 2026-12-11
+Robotics agent framework; no original link in the feed. Out of scope.
+
+### 🖥️ DeskDive — Score 3/10
+**Source:** GitHub new repos · 2026-12-15
+**Link:** https://github.com/lymvista/DeskDive
+Rust voice/screen computer-use clone; product repo, no research idea.
+
+### 🎧 localdive — Score 3/10
+**Source:** GitHub new repos · 2026-12-15
+**Link:** https://github.com/EschatiaLabs/localdive
+Local audio computer-use clone; no research idea.
+
+### 📘 fde-cookbook — Score 4/10
+**Source:** GitHub new repos · 2026-12-11
+**Link:** https://github.com/priyankavergadia/fde-cookbook
+30 AI system-design recipes; a learning resource, not a technique.
+
+## Re-listed (already scored)
+- Just-in-Time Worlds 6/10; InnovatorVL-v2 5/10; 360°-JEPA 4/10 (scored 2026-12-16).
+- OpenPhysics-Bench 7/10; NexTron 5/10; CAMEL 6/10; Lento 1.0 6/10; LingSante 4/10; freefall 4/10 (scored 2026-12-15).
+- PyRUA-Coder 6/10; Object Anchor 5/10; MiDiVLA 3/10; Qwen-SVG 5/10 (scored earlier).
 
 ## New Papers (this run — 2026-12-16)
 

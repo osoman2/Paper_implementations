@@ -9295,6 +9295,46 @@ with gr.Blocks(title="Vector Ridge Lab — POC demos", theme=LAB_THEME, css=LAB_
                 "---\n**Applicable to:** agent evaluation, self-improving agents, generalization checks. "
                 "Related to Tab 37 (Dream-RSI) and Tab 62 (ORGWorld). Illustration only."
             )
+        with poc_tab("FLEx: why failed attempts help test-time search only when you extrapolate away from them"):
+            gr.Markdown(
+                "## FLEx: why failed attempts help test-time search only when you extrapolate away from them\n"
+                "*Source: Hugging Face Daily Papers · 2026-12-15 · Score 8/10*\n\n"
+                "The paper compares independent sampling, which is diverse but ignores failures, with sequential "
+                "sampling, which uses failures but collapses toward flawed answers. FLEx is a training-free decoding "
+                "step that extrapolates the difference between the two sets of logits. This demo uses a toy "
+                "answer-distribution model, not the paper's models or benchmarks, to show the qualitative trade-off."
+            )
+            with gr.Tabs():
+                with gr.Tab("Findings"):
+                    from flex_search import FINDINGS as FX_CARDS
+                    for card in FX_CARDS:
+                        gr.Markdown(f"### {card['name']}\n\n{card['body']}")
+                with gr.Tab("Sampling Simulator"):
+                    from flex_search import simulate as fx_simulate
+                    with gr.Row():
+                        fx_m = gr.Number(value=-0.5, label="Correct-answer margin")
+                        fx_s = gr.Number(value=3.0, label="Flawed-anchor bias")
+                        fx_a = gr.Number(value=0.7, label="Extrapolation alpha")
+                        fx_n = gr.Number(value=3, label="Failed attempts in context")
+                    with gr.Row():
+                        fx_t = gr.Number(value=400, label="Problems")
+                        fx_sd = gr.Number(value=0, label="Seed")
+                        fx_h = gr.Number(value=0.5, label="Failure hint")
+                    fx_btn = gr.Button("Simulate")
+                    fx_txt = gr.Markdown()
+                    fx_tbl = gr.Dataframe(value=[], headers=["Mode", "solve@1 %", "solve@8 %", "Unique answers / 8"],
+                                          interactive=False)
+                    fx_btn.click(lambda m, s, a, n, t, sd, h: fx_simulate(m, s, a, n, t, sd, h),
+                                 [fx_m, fx_s, fx_a, fx_n, fx_t, fx_sd, fx_h], [fx_txt, fx_tbl])
+                with gr.Tab("Implementation Patterns"):
+                    from flex_search import IMPL_PATTERNS as FX_PATTERNS
+                    for p_ in FX_PATTERNS:
+                        gr.Markdown(f"#### {p_['name']}\n\n{p_['description']}")
+                        gr.Code(value=p_["code"], language="python", label=p_["name"])
+            gr.Markdown(
+                "---\n**Applicable to:** test-time scaling, rejection sampling, LLM inference, agent retry loops. "
+                "Related to Tab 37 (Dream-RSI) and Tab 54 (BestRand). Illustration only."
+            )
 
     wire_navigation(demo, region_dd, poc_dd, poc_tabs)
 
