@@ -1,0 +1,464 @@
+{
+ "fetched_at": "2026-12-18T17:44:00+00:00",
+ "items": [
+  {
+   "source": "huggingface",
+   "date": "2026-12-18",
+   "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
+   "url": "https://arxiv.org/abs/2612.23279",
+   "repo": "https://github.com/lab260ai/AASIST4",
+   "signal": "315 upvotes",
+   "summary": "Speech deepfake detectors that look solved on their own benchmark break down on audio from new generators, languages and channels, which is exactly where they are needed. We present AASIST4, a speech deepfake detector that generalises: a W2V-BERT 2.0 front-end with a scaled, deeper AASIST graph back-end, trained on 26,000 hours from 42 corpora in more than 40 languages. We evaluate it on 15 public test benchmarks, plus five new Arabic, Russian and dysarthric ones. On the 15, AASIST4 reaches a pooled EER of 4.05%, four times lower than the best released detector scored on all of them (16.3%), a"
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-18",
+   "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
+   "url": "https://arxiv.org/abs/2612.29160",
+   "repo": "https://github.com/DAGroup-PKU/ESPA",
+   "signal": "58 upvotes",
+   "summary": "ESPA enables large language models to run locally on consumer devices by co-optimizing memory, computation, and context handling while preserving privacy through sandboxed data access."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-18",
+   "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
+   "url": "https://arxiv.org/abs/2612.29238",
+   "repo": "https://github.com/OpenEnvision/WorldAtlas",
+   "signal": "56 upvotes",
+   "summary": "World generation aims to synthesize persistent worlds whose states endure across viewpoints and time, evolve under physically plausible dynamics, and respond faithfully to camera and action control. Yet video synthesis, camera-conditioned video generation, explicit 3D and 4D generation, and interactive world models are evaluated with different tasks, interfaces, and metrics, obscuring whether visual quality reflects a consistent world. We present WorldAtlas, a unified benchmark with 5,000 core image-conditioned world specifications, 960 duration-specific memory inputs, and 4,961 evaluator-side"
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-18",
+   "title": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
+   "url": "https://arxiv.org/abs/2612.27404",
+   "repo": "https://github.com/worv-ai/COOK-E",
+   "signal": "46 upvotes",
+   "summary": "Are current embodied policies ready to collaborate with real humans? While reliable human-robot collaboration (HRC) requires the joint evaluation of robot manipulation, planning, communication, and latency, existing benchmarks typically evaluate these capabilities in human-free environments, with scripted partners, or in simplified setups, and they neglect inference latency. Consequently, the ability of current embodied policies to collaborate with humans in practice remains unclear. We introduce COOK-E (COllaborative Open Kitchen-Evaluation), an HRC benchmark comprising five long-horizon kitc"
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-18",
+   "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
+   "url": "https://arxiv.org/abs/2612.29132",
+   "repo": "https://github.com/LARK-AI-Lab/Recurva",
+   "signal": "44 upvotes",
+   "summary": "Recursive self-improvement (RSI) promises AI systems that strengthen not only their task performance, but also the mechanism that produces subsequent improvements. In practice, however, this recursive effect is rarely explicit: task gains alone cannot distinguish a better system from a better improver, gains are hard to attribute when system states, tasks, and budgets vary, and feedback consumed during optimization can mask poor generalization. We introduce Recurva, an infrastructure for designing, executing, debugging, and auditing RSI algorithms. At its core is an algorithm-independent neste"
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-18",
+   "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+   "url": "https://arxiv.org/abs/2612.28817",
+   "repo": "https://github.com/Tulirous/ARC-AGI-3D",
+   "signal": "43 upvotes",
+   "summary": "How well can agents execute tasks from abstract goals through visual interaction in 3D environments? We introduce ARC-AGI-3D, a physics-based benchmark spanning 12 scenes, five domains, and 48 tasks (L1-L4) along two complementary axes: two levels of instruction abstraction and two levels of robot control. Each task pairs a standard and an abstract prompt under matched starts and predicates (96 variants), probing rule discovery, planning, memory, and emergencies. Along the control axis, the High-Level track pairs dual views, discrete navigation, and pose-conditioned interact under an energy bu"
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-18",
+   "title": "PEAR-Go: Learning to Use Robots Efficiently",
+   "url": "https://arxiv.org/abs/2612.29072",
+   "repo": "https://github.com/czg1225/PEAR-Go",
+   "signal": "39 upvotes",
+   "summary": "PEAR-Go is an efficient post-training method that improves robot-use agents' success rates while cutting training and inference costs by using atomic-task training, a thinking allowance reward, and action-aware context dropping."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-18",
+   "title": "Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction",
+   "url": "https://arxiv.org/abs/2612.29005",
+   "repo": "https://github.com/CoderChen01/agentic-behavioral-perception",
+   "signal": "37 upvotes",
+   "summary": "In face-to-face conversation, unspoken meaning often surfaces through fleeting nonverbal shifts: brief visual or vocal departures from personal baselines in dyadic context. Prior paradigms treat behavior as fixed-label clip classification or generic video QA, missing dyadic interaction. We introduce Agentic Behavioral Perception, framing behavioral observation as active, context-grounded investigation over full dyadic streams. We build DyadKit, a multimodal extraction and query engine for dyadic video, and SubtleLens, a controlled testbed for harness evolution. Across cost-efficient frontier L"
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-17",
+   "title": "What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction",
+   "url": "https://arxiv.org/abs/2612.11568",
+   "repo": "https://github.com/Linxi000/attention-misalignment",
+   "signal": "102 upvotes",
+   "summary": "Anticipating the user's immediate focus within assistant replies remains difficult for current LLMs and related methods, though front-loading predicted focus can reduce dialogue turns and improve task completion."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-17",
+   "title": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
+   "url": "https://arxiv.org/abs/2612.25958",
+   "repo": "https://github.com/DAGroup-PKU/PixVerse-Omni",
+   "signal": "57 upvotes",
+   "summary": "We introduce PixVerse-Omni, to the best of our knowledge, the world's first video model to natively generate 90-second videos at 2K resolution. A single backbone supports generation and editing from text, images, and multimodal references without task- or modality-based routing to separate specialist models. PixVerse Omni-One, our multimodal architecture, runs on the OmniCore computational engine. For spatiotemporal contexts exceeding one million tokens, Flow-Adaptive Sparse Attention controls which tokens exchange information, while Pix-MoE selects experts for each visual token. A dual-branch"
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-17",
+   "title": "Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation",
+   "url": "https://arxiv.org/abs/2612.26075",
+   "repo": "https://github.com/PolyU-VCLab/StreamDuo",
+   "signal": "42 upvotes",
+   "summary": "StreamDuo harmonizes past and present by distilling history and realtime teachers into a unified student for streaming video understanding under fixed memory."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-17",
+   "title": "Pull-Push Vector Quantization: Learning Every Code without Auxiliary Losses",
+   "url": "https://arxiv.org/abs/2612.21769",
+   "repo": "",
+   "signal": "41 upvotes",
+   "summary": "Pull-Push Vector Quantization replaces auxiliary codebook and commitment losses by passing reconstruction gradients to all codes through a Gaussian kernel, improving VQ tokenizer training and autoregressive image generation."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-17",
+   "title": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
+   "url": "https://arxiv.org/abs/2612.21936",
+   "repo": "",
+   "signal": "41 upvotes",
+   "summary": "As Embodied AI advances in perception, prediction, and control, safety evaluation becomes increasingly critical before real-world deployment. Yet existing safety evaluations primarily emphasize machine-centric safety, which focuses on robotic motion and physical constraints while overlooking that physical compliance does not guarantee real-world harmlessness and that safety depends on both the task and the environment. To address these limitations, we advocate an extension toward human-centric safety, which focuses on whether robotic behaviors cause real-world harm to humans and other stakehol"
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-17",
+   "title": "Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space",
+   "url": "https://arxiv.org/abs/2612.23913",
+   "repo": "",
+   "signal": "37 upvotes",
+   "summary": "Cosmos-Latent-Policy uses a lightweight latent gateway and action expert within a frozen video world model to enable efficient robotic control without video generation, achieving strong simulated and real-world performance."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-17",
+   "title": "AuraWorld: An Agent Harness for Self-Evolving Code to World",
+   "url": "https://arxiv.org/abs/2612.26709",
+   "repo": "https://github.com/NoizAI/AuraWorld",
+   "signal": "36 upvotes",
+   "summary": "In code-driven world models, coding agents author a world as an executable program whose coarse proxy videos guide a video diffusion model toward realistic observations. As the creator of this world, the agent should be responsible for observing it, revising it, and making it increasingly realistic and faithful to its intended design. We introduce AuraWorld, an agent harness for self-evolving code world models in which agents leverage their coding and review capabilities to continually improve the video diffusion model that renders code-defined worlds. Specifically, placing the agent at the ce"
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-17",
+   "title": "BOXBOX: Recursive Harness Self-Improvement for Long-Running Performance Optimization",
+   "url": "https://arxiv.org/abs/2611.09218",
+   "repo": "",
+   "signal": "28 upvotes",
+   "summary": "Automated harness optimization improves agents by learning from trajectories and task feedback. Existing offline methods use reference answers to optimize harnesses for reuse on held-out tasks. However, many real-world tasks are open-ended, while long runs expose new difficulties that offline-optimized harnesses may not address. To study harness optimization in these settings, we introduce PerfRace, a benchmark for long-running performance optimization of software projects, and investigate whether agents can use task-specific experience to recursively improve their harnesses during an ongoing "
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-16",
+   "title": "360°-JEPA: Latent Prediction Is All You Need",
+   "url": "https://arxiv.org/abs/2612.22573",
+   "repo": "https://github.com/DeepCybo-PhysAI/360-JEPA",
+   "signal": "268 upvotes",
+   "summary": "A simple latent-prediction objective adapts frozen pretrained visual encoders to 360° panoramas, improving geometric and semantic performance without changing inference cost."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-16",
+   "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+   "url": "https://arxiv.org/abs/2612.22951",
+   "repo": "https://github.com/TencentARC/JiT-World",
+   "signal": "76 upvotes",
+   "summary": "JiT-World connects coding agents and a streaming video model through 2D boxes to enable on-demand, persistent, and continuously evolving interactive worlds without costly 3D annotations."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-16",
+   "title": "AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue",
+   "url": "https://arxiv.org/abs/2612.11004",
+   "repo": "https://github.com/SeerRay-Lab/AV-DuplexBench",
+   "signal": "41 upvotes",
+   "summary": "AV-DuplexBench provides a unified full-duplex audio-visual benchmark evaluating whether assistants should change or preserve behavior across speaking/silent states and audio/visual cues, while revealing gaps in current real-time systems."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-16",
+   "title": "InnovatorVL-v2: A Multimodal Large Language Model for Scientific Discovery and Industry",
+   "url": "https://arxiv.org/abs/2612.21257",
+   "repo": "https://github.com/turturturturtur/InnovatorVL-v2-eval-harness",
+   "signal": "39 upvotes",
+   "summary": "We introduce InnovatorVL-v2, a dense 9B-parameter multimodal model built on Qwen3.5-9B-Base that strengthens both general and scientific understanding through a training pipeline centred on systematic curation of public multimodal corpora. The training pipeline combines data selection, instruction synthesis, mixture optimisation, and token-level credit assignment. Recursive self-improvement guides data scoring and retention-range search for continued pre-training. For supervised fine-tuning, failure-guided synthesis creates evidence-grounded instructions for problem types identified from devel"
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-16",
+   "title": "Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation",
+   "url": "https://arxiv.org/abs/2612.24800",
+   "repo": "https://github.com/InternLM/Sage-Evolve",
+   "signal": "37 upvotes",
+   "summary": "Sustaining self-evolving post-training hinges less on training execution than on whether evaluation continuously surfaces genuine capability gaps, as static, exposed benchmarks saturate quickly and invite overfitting or rubric gaming. We present  1.0, an open-source framework built on a dual-loop architecture that pairs model optimization with dynamic capability observation. While observation continuously steers training priorities, its evaluation component, Sage Atlas, evolves independently of training feedback to prevent leakage and gaming. Specifically, Sage Atlas shifts evaluation from fix"
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-16",
+   "title": "Finding scientific opportunities for artificial intelligence",
+   "url": "https://arxiv.org/abs/2612.23625",
+   "repo": "https://github.com/Jeryi-Sun/ai-science-navigator",
+   "signal": "23 upvotes",
+   "summary": "Artificial intelligence (AI) has advanced science largely by addressing predefined tasks, yet identifying where AI could further advance scientific knowledge remains challenging. We developed AI Science Navigator to identify research opportunities in the scientific literature. Across 24,349 question records in 24 fields, most research plans prioritized establishing conditions for learning and validation. Among 5,261 records that met our AI readiness criteria and showed limited AI progress, 47.2% showed substantial progress when all scientific methods were considered. Most literature-supported "
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-16",
+   "title": "Touch in the Loop: Hierarchical Visuo-Tactile World Action Models for Contact-Rich Manipulation",
+   "url": "https://arxiv.org/abs/2612.13532",
+   "repo": "https://github.com/bl9cksheep/touch-in-the-loop-code",
+   "signal": "20 upvotes",
+   "summary": "A large-scale vision-tactile-language-action dataset and a hierarchical visuo-tactile world action model with tactile feedback at execution and prediction levels improve real-world manipulation success, robustness, and generalization."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-15",
+   "title": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
+   "url": "https://arxiv.org/abs/2612.18501",
+   "repo": "https://github.com/OpenRSI-Foundation/openphysics-bench",
+   "signal": "155 upvotes",
+   "summary": "Can autonomous AI agents make verifiable advances on open problems in physics? Answering this question requires measuring scientific progress when the optimal solution is unknown. We introduce OpenPhysics-Bench, a benchmark of 50 research tasks across seven subdomains of physics, including 41 open research problems. Each task establishes a research reference from the literature or verified results and uses a programmatic verifier to measure further progress. The benchmark is validated through domain-expert review, adversarial verifier testing, and trajectory audits. Using OpenPhysics-Bench, we"
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-15",
+   "title": "NexTron: Next-Generation Training Engine for Frontier Models",
+   "url": "https://arxiv.org/abs/2612.20313",
+   "repo": "",
+   "signal": "106 upvotes",
+   "summary": "The cost of advancing frontier intelligence depends as much on software as on hardware. We present NexTron, Physion Labs' GPU-agnostic training engine, which introduces a new paradigm for model training by breaking the traditional dependence of model scale and training efficiency on GPU memory capacity through a RAM-centric architecture: persistent model states reside in host RAM, while GPU high-bandwidth memory (HBM) holds only the working set of computation. This separation enables larger batches, less recomputation, and longer contexts, while the runtime overlaps data movement and state upd"
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-15",
+   "title": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
+   "url": "https://arxiv.org/abs/2612.22396",
+   "repo": "https://github.com/HiDream-ai/API-World",
+   "signal": "103 upvotes",
+   "summary": "Video-generation intelligence depends not only on visual fidelity, but on faithful physical dynamics and causal consequences. This report introduces a series of HiDream Video models, namely HiDream-O1-Video and HiDream-A1, as complementary paths toward this objective. HiDream-O1-Video develops learned event coherence through multi-level causal binding at the levels of structure, distribution, and preference: event orchestration, native text--video--audio generation under synchronized audiovisual supervision, and diffusion reinforcement learning with multimodal rewards. It supports content-adap"
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-15",
+   "title": "ArcheOne-3D: Grounding Any 3D Object in the Wild",
+   "url": "https://arxiv.org/abs/2612.19038",
+   "repo": "https://github.com/ArcheOne-AI/ArcheOne-3D",
+   "signal": "73 upvotes",
+   "summary": "ArcheOne-3D is a 3D-native multimodal large language model that performs instruction-guided 3D object grounding with structured 3D bounding boxes and depth-enhanced spatial perception, outperforming specialist monocular 3D grounding and spatial understanding models."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-15",
+   "title": "Thanks for Failing: Better Test-Time Search from Wrong Attempts",
+   "url": "https://arxiv.org/abs/2612.21487",
+   "repo": "https://github.com/facebookresearch/flex",
+   "signal": "57 upvotes",
+   "summary": "Test-time scaling (TTS) methods are central to both LLM evaluation and post-training pipelines. They not only improve inference-time accuracy but also support rejection sampling and search- or verifier-guided trajectory generation for reinforcement learning. For rollout generation, TTS methods often comprise two primitives: independent sampling from a shared context, and sequential sampling conditioned on previous attempts. Recent work finds that independent sampling often outperforms sequential sampling, yet we observe that these two primitives have competing strengths. Independent sampling e"
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-15",
+   "title": "AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models",
+   "url": "https://arxiv.org/abs/2612.21728",
+   "repo": "",
+   "signal": "48 upvotes",
+   "summary": "AuxGeoWAM uses an auxiliary geometry diffusion transformer to supervise a robotic policy backbone with ground-truth XYZ point maps, improving manipulation success without requiring geometric inputs at inference."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-15",
+   "title": "OpenOCRv2 Technical Report: Towards the 2.0 Era of Open-Source General OCR Systems",
+   "url": "https://arxiv.org/abs/2612.19433",
+   "repo": "https://github.com/YesianRohn/OpenOCRv2",
+   "signal": "42 upvotes",
+   "summary": "OpenOCRv2 combines scalable automated data construction with compact task-specific detection and recognition models to achieve accurate, efficient general OCR across diverse tasks and languages."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-15",
+   "title": "CAMEL Framework: A Comprehensive Framework for Scaling Agent Systems and Applications",
+   "url": "https://arxiv.org/abs/2612.18082",
+   "repo": "https://github.com/camel-ai/camel",
+   "signal": "41 upvotes",
+   "summary": "CAMEL is a modular multi-agent framework designed to support research on scaling laws of agents through scaling agents, environments, and evolution, and it is empirically validated across over 30 benchmarks."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-14",
+   "title": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
+   "url": "https://arxiv.org/abs/2612.16318",
+   "repo": "",
+   "signal": "113 upvotes",
+   "summary": "We introduce LingSante-3.1-flash, an open-weight mixture-of-experts model with 560B total parameters and 25B activated parameters per token, designed to strengthen medical reasoning and professional judgment while retaining general capabilities. We target healthcare workflows in which models must interpret evolving evidence, decide what to query, and act in the environment to deliver results. To support this setting, we use a multi-stage pipeline that progressively moves from knowledge acquisition to clinical decision execution: (1) pretraining on mixed medical and general corpora for a broad "
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-14",
+   "title": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
+   "url": "https://arxiv.org/abs/2612.17072",
+   "repo": "",
+   "signal": "78 upvotes",
+   "summary": "OpenSauce separates platform-agnostic task skills from platform-specific environment interfaces, allowing coding agents to transfer robot experience across embodiments and scenes without new data or retraining."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-14",
+   "title": "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
+   "url": "https://arxiv.org/abs/2612.18627",
+   "repo": "",
+   "signal": "58 upvotes",
+   "summary": "Robot-use agents (RUAs) built on large proprietary vision-language models (VLMs) generalize beyond specialist visuomotor policies, yet remain too slow for real-time control due to remote APIs, verbose chain-of-thought (CoT) code, and growing visual histories. Compact open-weight VLMs run far faster but lag sharply on manipulation, while direct training over unconstrained coding obscures what drives generalist control. We study the action-and-feedback layer between a VLM and robot hardware, termed the Agent-Robot Interface (ARI), and uncover a bias-variance trade-off. Missing primitives or clos"
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-14",
+   "title": "Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners",
+   "url": "https://arxiv.org/abs/2612.17541",
+   "repo": "https://github.com/worv-ai/collaparte",
+   "signal": "46 upvotes",
+   "summary": "A robot arm that works with an uncontrolled partner, such as another robot or a person, must keep pace with that partner. We ask whether a policy learned from demonstrations can keep pace with a partner whose timing differs from that of its demonstrations. To find out, we introduce CollaParte, a benchmark built from bimanual demonstrations in which the two arms no longer share one policy. The learned policy controls only the left arm, and the right arm moves on its own as the partner. The partner keeps its role and trajectory but changes its timing by pausing or by moving slower or faster. We "
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-14",
+   "title": "Action-Conditioned Video World Model as a Generalist Robotic Data Platform",
+   "url": "https://arxiv.org/abs/2612.18985",
+   "repo": "https://github.com/WayneJin0918/Echo-RoboWorld",
+   "signal": "39 upvotes",
+   "summary": "An action-conditioned video world model is adapted into a robotic data platform that generates audited clips with commanded actions and provenance, improving video quality and action-following while supporting pretraining and task fine-tuning."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-14",
+   "title": "SuperArt: Articulated Object Decomposition with Consistent Superquadrics",
+   "url": "https://arxiv.org/abs/2612.10413",
+   "repo": "",
+   "signal": "30 upvotes",
+   "summary": "SuperArt jointly recovers a shared superquadric decomposition and articulated motion from multi-state point clouds by alternating attention within and across states, improving reconstruction consistency and articulation estimation for robotic manipulation and rearticulable object generation."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-14",
+   "title": "StreamJIT: Duplex inference for Timely Proactive Video Interaction",
+   "url": "https://arxiv.org/abs/2612.15490",
+   "repo": "https://github.com/YXY0807/StreamJIT",
+   "signal": "25 upvotes",
+   "summary": "StreamJIT decouples answer preparation from notification delivery using a duplex architecture and temporal notification module to enable low-latency proactive streaming video monitoring, improving request fulfillment rate over a Qwen3-VL-4B-Instruct baseline."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-14",
+   "title": "Qwen-Image-2.1: A General, Fast, and Strong Open Image Generation Foundation Model",
+   "url": "https://arxiv.org/abs/2612.18943",
+   "repo": "https://github.com/QwenLM/Qwen-Image-2.1",
+   "signal": "24 upvotes",
+   "summary": "Existing open image generation models excel in specific verticals such as text rendering, portraits, and aesthetics. Although proprietary models demonstrate preliminary general-purpose generation capability, their pipelines are opaque, often agentic, and computationally heavy. This leaves the open-source community in need of a general, fast, and strong foundation model. To this end, we present Qwen-Image-2.1, a foundation model that unifies text-to-image generation, single- and multi-image editing, and transparent image generation in a single framework. To support general image generation, we "
+  },
+  {
+   "source": "github",
+   "date": "2026-12-15",
+   "title": "walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+   "url": "https://github.com/walidboulanouar/freefall",
+   "repo": "https://github.com/walidboulanouar/freefall",
+   "signal": "29761 stars",
+   "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model."
+  },
+  {
+   "source": "github",
+   "date": "2026-12-15",
+   "title": "lymvista/DeskDive: Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+   "url": "https://github.com/lymvista/DeskDive",
+   "repo": "https://github.com/lymvista/DeskDive",
+   "signal": "3047 stars",
+   "summary": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP."
+  },
+  {
+   "source": "github",
+   "date": "2026-12-14",
+   "title": "nexu-io/opentv: 🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
+   "url": "https://github.com/nexu-io/opentv",
+   "repo": "https://github.com/nexu-io/opentv",
+   "signal": "1414 stars",
+   "summary": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok."
+  },
+  {
+   "source": "github",
+   "date": "2026-12-11",
+   "title": "51bodila/awesome-chatgpt-trading: Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
+   "url": "https://github.com/51bodila/awesome-chatgpt-trading",
+   "repo": "https://github.com/51bodila/awesome-chatgpt-trading",
+   "signal": "1177 stars",
+   "summary": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex."
+  },
+  {
+   "source": "github",
+   "date": "2026-12-12",
+   "title": "hejingzhouai/geminidock: GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI",
+   "url": "https://github.com/hejingzhouai/geminidock",
+   "repo": "https://github.com/hejingzhouai/geminidock",
+   "signal": "905 stars",
+   "summary": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI"
+  },
+  {
+   "source": "github",
+   "date": "2026-12-17",
+   "title": "web-casa/divemakeup: Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
+   "url": "https://github.com/web-casa/divemakeup",
+   "repo": "https://github.com/web-casa/divemakeup",
+   "signal": "636 stars",
+   "summary": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP."
+  },
+  {
+   "source": "github",
+   "date": "2026-12-16",
+   "title": "huizhi-ai/AI-IAM: Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
+   "url": "https://github.com/huizhi-ai/AI-IAM",
+   "repo": "https://github.com/huizhi-ai/AI-IAM",
+   "signal": "613 stars",
+   "summary": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)"
+  },
+  {
+   "source": "github",
+   "date": "2026-12-14",
+   "title": "A7s-AI/a7s-builder: Wish-driven coding for production-grade products — Agent-native full-stack builder for Cloudflare Workers, D1, R2, payments & A7s Analytics. (MIT)",
+   "url": "https://github.com/A7s-AI/a7s-builder",
+   "repo": "https://github.com/A7s-AI/a7s-builder",
+   "signal": "588 stars",
+   "summary": "Wish-driven coding for production-grade products — Agent-native full-stack builder for Cloudflare Workers, D1, R2, payments & A7s Analytics. (MIT)"
+  },
+  {
+   "source": "github",
+   "date": "2026-12-15",
+   "title": "EschatiaLabs/localdive: The fully local, free and open source alternative to OpenAI Skydive. Talk to your computer and it does the task: localdive listens, answers, points and clicks with local models on macOS, Windows and Linux. Install with npx localdive, Homebrew or Scoop.",
+   "url": "https://github.com/EschatiaLabs/localdive",
+   "repo": "https://github.com/EschatiaLabs/localdive",
+   "signal": "418 stars",
+   "summary": "The fully local, free and open source alternative to OpenAI Skydive. Talk to your computer and it does the task: localdive listens, answers, points and clicks with local models on macOS, Windows and Linux. Install with npx localdive, Homebrew or Scoop."
+  },
+  {
+   "source": "github",
+   "date": "2026-12-14",
+   "title": "ZSeven-W/craft-flow: AI-native creative studio for Google Antigravity. Use your Google Flow credits to generate images and videos without an API key or Chrome extension. Edit layers, SVG text and timelines locally. Lyria 4 music is in preview.",
+   "url": "https://github.com/ZSeven-W/craft-flow",
+   "repo": "https://github.com/ZSeven-W/craft-flow",
+   "signal": "389 stars",
+   "summary": "AI-native creative studio for Google Antigravity. Use your Google Flow credits to generate images and videos without an API key or Chrome extension. Edit layers, SVG text and timelines locally. Lyria 4 music is in preview."
+  },
+  {
+   "source": "github",
+   "date": "2026-12-14",
+   "title": "rustyardorg/rustyard: Free, open-source app store and package manager for Rust apps. Find Rust alternatives to programs you use (VS Code → Zed, grep → ripgrep) and install them on Windows, macOS and Linux. Includes an MCP server for AI agents, a REST API and an open registry.",
+   "url": "https://github.com/rustyardorg/rustyard",
+   "repo": "https://github.com/rustyardorg/rustyard",
+   "signal": "347 stars",
+   "summary": "Free, open-source app store and package manager for Rust apps. Find Rust alternatives to programs you use (VS Code → Zed, grep → ripgrep) and install them on Windows, macOS and Linux. Includes an MCP server for AI agents, a REST API and an open registry."
+  },
+  {
+   "source": "github",
+   "date": "2026-12-11",
+   "title": "priyankavergadia/fde-cookbook: How to become a top 1% Forward Deployed Engineer: 30 AI system design recipes with runnable apps (one a day, 1-30 December), plus the customer skills code won't teach you.",
+   "url": "https://github.com/priyankavergadia/fde-cookbook",
+   "repo": "https://github.com/priyankavergadia/fde-cookbook",
+   "signal": "337 stars",
+   "summary": "How to become a top 1% Forward Deployed Engineer: 30 AI system design recipes with runnable apps (one a day, 1-30 December), plus the customer skills code won't teach you."
+  }
+ ]
+}
