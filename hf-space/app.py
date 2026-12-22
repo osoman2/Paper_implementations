@@ -9335,6 +9335,45 @@ with gr.Blocks(title="Vector Ridge Lab — POC demos", theme=LAB_THEME, css=LAB_
                 "---\n**Applicable to:** test-time scaling, rejection sampling, LLM inference, agent retry loops. "
                 "Related to Tab 37 (Dream-RSI) and Tab 54 (BestRand). Illustration only."
             )
+        with poc_tab("TwinEnv-Bench: why a greenhouse sandbox hides whether an agent can adapt to its host"):
+            gr.Markdown(
+                "## TwinEnv-Bench: why a greenhouse sandbox hides whether an agent can adapt to its host\n"
+                "*Source: Hugging Face Daily Papers · 2026-12-21 · Score 8/10*\n\n"
+                "Software agents are usually trained and evaluated in uniform containers with permissive defaults. "
+                "TwinEnv-Bench runs each task in a baseline sandbox and in a sandbox shifted by one variable, so "
+                "the pass-rate gap isolates adaptation. This demo uses a toy pass-rate model, not the paper's "
+                "tasks or models, to show why loud and silent shifts need different skills."
+            )
+            with gr.Tabs():
+                with gr.Tab("Findings"):
+                    from twinenv_bench import FINDINGS as TE_CARDS
+                    for card in TE_CARDS:
+                        gr.Markdown(f"### {card['name']}\n\n{card['body']}")
+                with gr.Tab("Paired Simulator"):
+                    from twinenv_bench import simulate as te_simulate
+                    with gr.Row():
+                        te_b = gr.Number(value=0.8, label="Greenhouse skill (0-1)")
+                        te_r = gr.Number(value=0.7, label="Reactive recovery after an error (0-1)")
+                        te_p = gr.Number(value=0.2, label="Proactive host checking (0-1)")
+                    with gr.Row():
+                        te_ls = gr.Number(value=0.5, label="Share of loud shifts (0-1)")
+                        te_t = gr.Number(value=93, label="Paired tasks")
+                        te_sd = gr.Number(value=0, label="Seed")
+                    te_btn = gr.Button("Simulate")
+                    te_txt = gr.Markdown()
+                    te_tbl = gr.Dataframe(value=[], headers=["Condition", "Pass %", "Gap vs baseline (points)"],
+                                          interactive=False)
+                    te_btn.click(lambda b, r, p, ls, t, sd: te_simulate(b, r, p, ls, t, sd),
+                                 [te_b, te_r, te_p, te_ls, te_t, te_sd], [te_txt, te_tbl])
+                with gr.Tab("Implementation Patterns"):
+                    from twinenv_bench import IMPL_PATTERNS as TE_PATTERNS
+                    for p_ in TE_PATTERNS:
+                        gr.Markdown(f"#### {p_['name']}\n\n{p_['description']}")
+                        gr.Code(value=p_["code"], language="python", label=p_["name"])
+            gr.Markdown(
+                "---\n**Applicable to:** agent evaluation, sandbox design, terminal and software agents. "
+                "Related to Tab 62 (ORGWorld). Illustration only."
+            )
 
     wire_navigation(demo, region_dd, poc_dd, poc_tabs)
 
