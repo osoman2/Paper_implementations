@@ -40,6 +40,50 @@ Last updated: 2026-12-23
 
 
 
+
+## New Papers (this run — 2026-12-24)
+
+### 🖥️ [WorkX: A Privacy-first and Cost-efficient AI Assistant] — Score 8/10
+**Source:** Hugging Face Daily Papers · 2026-12-23
+**Link:** https://arxiv.org/abs/2612.36899
+Desktop agent that picks an on-device or cloud model each turn from reasoning complexity and expected tool use, with model-specific working contexts over a shared history. Reported: hybrid cuts cloud tokens 42.61% and API cost 38.05%, composite score 95.53 to 86.44 (nine simulated conversations). Direct agent cost/latency topic; overlaps the efficiency tabs and Tab 65 only loosely. **poc_idea:** per-turn router simulator: sweep a complexity threshold, show cloud-token and cost savings versus the composite-score drop
+**Implemented:** Yes — `hf-space/workx_router/` · Tab 66 in `hf-space/app.py` (2026-12-24)
+
+### 🔁 [Looping Can Improve LLM Self-Assessment] — Score 8/10
+**Source:** Hugging Face Daily Papers · 2026-12-23
+**Link:** https://arxiv.org/abs/2612.36998
+More recurrent loops in looped LLMs improve confidence calibration and discrimination more cheaply than longer explicit reasoning; overconfidence remains. Evaluation-relevant, but overlaps Tab 29 (Uncertainty Calibration) and needs a looped model to demo faithfully. Backlog.
+
+### 🤖 [MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction] — Score 7/10
+**Source:** Hugging Face Daily Papers · 2026-12-23
+**Link:** https://arxiv.org/abs/2612.35593
+Training-free full-duplex computer-use agent decoupling audio-visual perception from action. Needs multimodal model and audio to demo.
+
+### 🧩 [Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE] — Score 7/10
+**Source:** Hugging Face Daily Papers · 2026-12-23
+**Link:** https://arxiv.org/abs/2612.37744
+Nested family of intact-expert sub-models from one MoE across memory budgets. Efficiency-relevant but requires a real MoE checkpoint.
+
+### 🧍 [AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles] — Score 6/10
+**Source:** Hugging Face Daily Papers · 2026-12-23
+**Link:** https://arxiv.org/abs/2612.30173
+Agentic robotics runtime for continuous operation around people. Robotics focus; tangential.
+
+### 🔬 [AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation] — Score 6/10
+**Source:** Hugging Face Daily Papers · 2026-12-23
+**Link:** https://arxiv.org/abs/2612.37602
+Benchmark of ray-traced labs with alien laws for agent discovery. Heavy 3D environment; overlaps eval-benchmark tabs.
+
+### 🦾 [Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots] — Score 5/10
+**Source:** Hugging Face Daily Papers · 2026-12-23
+**Link:** https://arxiv.org/abs/2612.35514
+Coding-agent humanoid motion synthesis; robotics, tangential.
+
+### 🔌 [BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout] — Score 5/10
+**Source:** Hugging Face Daily Papers · 2026-12-23
+**Link:** https://arxiv.org/abs/2612.35410
+Analog IC layout benchmark; domain-specific.
+
 ## New Papers (this run — 2026-12-23)
 
 No new candidates: no JournalClub/AlphaSignal emails after 2026-12-22 and the `feeds` branch has no items after 2026-12-22 (last fetch 2026-12-22T19:23Z). No POC today.

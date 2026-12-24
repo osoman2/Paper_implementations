@@ -9374,6 +9374,47 @@ with gr.Blocks(title="Vector Ridge Lab — POC demos", theme=LAB_THEME, css=LAB_
                 "---\n**Applicable to:** agent evaluation, sandbox design, terminal and software agents. "
                 "Related to Tab 62 (ORGWorld). Illustration only."
             )
+        with poc_tab("WorkX: why per-turn local or cloud routing saves tokens but costs some task quality"):
+            gr.Markdown(
+                "## WorkX: why per-turn local or cloud routing saves tokens but costs some task quality\n"
+                "*Source: Hugging Face Daily Papers · 2026-12-23 · Score 8/10*\n\n"
+                "WorkX is a desktop agent that picks an on-device or a cloud model at each turn from the expected "
+                "reasoning complexity and tool use. The paper reports 42.61% fewer cloud tokens at a lower composite "
+                "score. This demo uses a toy router with made-up quality and token numbers, not the paper's "
+                "system, to show how the routing threshold moves that trade-off."
+            )
+            with gr.Tabs():
+                with gr.Tab("Findings"):
+                    from workx_router import FINDINGS as WX_CARDS
+                    for card in WX_CARDS:
+                        gr.Markdown(f"### {card['name']}\n\n{card['body']}")
+                with gr.Tab("Router Simulator"):
+                    from workx_router import simulate as wx_simulate, sweep as wx_sweep
+                    with gr.Row():
+                        wx_th = gr.Number(value=0.6, label="Cloud threshold (0-1)")
+                        wx_hs = gr.Number(value=0.35, label="Share of hard turns (0-1)")
+                    with gr.Row():
+                        wx_n = gr.Number(value=400, label="Turns")
+                        wx_sd = gr.Number(value=0, label="Seed")
+                    wx_btn = gr.Button("Simulate")
+                    wx_txt = gr.Markdown()
+                    wx_tbl = gr.Dataframe(value=[], headers=["Policy", "Cloud turns %", "Cloud tokens", "Quality", "Quality change"],
+                                          interactive=False)
+                    wx_btn.click(lambda th, hs, n, sd: wx_simulate(th, n, hs, sd),
+                                 [wx_th, wx_hs, wx_n, wx_sd], [wx_txt, wx_tbl])
+                    wx_sw_btn = gr.Button("Sweep thresholds")
+                    wx_sw_tbl = gr.Dataframe(value=[], headers=["Threshold", "Cloud token savings %", "Quality change"],
+                                             interactive=False)
+                    wx_sw_btn.click(lambda hs, n, sd: wx_sweep(n, hs, sd), [wx_hs, wx_n, wx_sd], [wx_sw_tbl])
+                with gr.Tab("Implementation Patterns"):
+                    from workx_router import IMPL_PATTERNS as WX_PATTERNS
+                    for p_ in WX_PATTERNS:
+                        gr.Markdown(f"#### {p_['name']}\n\n{p_['description']}")
+                        gr.Code(value=p_["code"], language="python", label=p_["name"])
+            gr.Markdown(
+                "---\n**Applicable to:** agent cost control, privacy-first assistants, local and cloud inference. "
+                "Related to the efficiency tabs. Illustration only."
+            )
 
     wire_navigation(demo, region_dd, poc_dd, poc_tabs)
 
