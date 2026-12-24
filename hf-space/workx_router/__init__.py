@@ -90,13 +90,15 @@ def simulate(threshold=0.6, turns=400, hard_share=0.35, seed=0):
 
 def sweep(turns=400, hard_share=0.35, seed=0):
     """Rows of [threshold, cloud token savings %, quality change] for thresholds 0.1..0.9."""
+    val = _validate(0.5, turns, hard_share, seed)
+    if val is None:
+        return []
+    _, n, hs, sd = val
     out = []
     for t in (0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9):
-        _, rows = simulate(t, turns, hard_share, seed)
-        if not rows:
-            return []
-        rng = np.random.default_rng(int(seed))
-        hard, cx, tool = _turns(int(turns), float(hard_share), rng)
+        _, rows = simulate(t, n, hs, sd)
+        rng = np.random.default_rng(sd)
+        hard, cx, tool = _turns(n, hs, rng)
         tokens = np.where(hard, 1800, 600)
         cloud = np.maximum(cx, 0.8 * tool) >= t
         out.append([f"{t:.1f}", f"{100 * (1 - tokens[cloud].sum() / tokens.sum()):.1f}", rows[1][4]])
