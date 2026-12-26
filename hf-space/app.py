@@ -9415,6 +9415,44 @@ with gr.Blocks(title="Vector Ridge Lab — POC demos", theme=LAB_THEME, css=LAB_
                 "---\n**Applicable to:** agent cost control, privacy-first assistants, local and cloud inference. "
                 "Related to the efficiency tabs. Illustration only."
             )
+        with poc_tab("3DGameAgentBench: why the request history, not the latest request, decides what to test"):
+            gr.Markdown(
+                "## 3DGameAgentBench: why the request history, not the latest request, decides what to test\n"
+                "*Source: Hugging Face Daily Papers · 2026-12-25 · Score 8/10*\n\n"
+                "3DGameAgentBench follows 65 browser-based 3D games through 529 user requests, where users add, "
+                "revise and withdraw requirements. Testing only the latest request misses broken earlier features; "
+                "reusing every old test penalizes requested changes. This demo uses a toy request log and a toy "
+                "agent, not the paper's games or results, to show how the three test policies disagree."
+            )
+            with gr.Tabs():
+                with gr.Tab("Findings"):
+                    from gamebench_history import FINDINGS as GB_CARDS
+                    for card in GB_CARDS:
+                        gr.Markdown(f"### {card['name']}\n\n{card['body']}")
+                with gr.Tab("Test Policy Simulator"):
+                    from gamebench_history import simulate as gb_simulate, show_history as gb_history
+                    with gr.Row():
+                        gb_n = gr.Number(value=40, label="User requests")
+                        gb_p = gr.Number(value=0.1, label="Chance the agent breaks an earlier feature (0-1)")
+                        gb_sd = gr.Number(value=0, label="Seed")
+                    gb_btn = gr.Button("Simulate")
+                    gb_txt = gr.Markdown()
+                    gb_tbl = gr.Dataframe(value=[], headers=["Policy", "Wrong verdicts", "Missed breaks", "False failures", "Accuracy %"],
+                                          interactive=False)
+                    gb_btn.click(gb_simulate, [gb_n, gb_p, gb_sd], [gb_txt, gb_tbl])
+                    gb_h_btn = gr.Button("Show the first 12 requests")
+                    gb_h_tbl = gr.Dataframe(value=[], headers=["Step", "Operation", "Feature", "Value", "Live features"],
+                                            interactive=False)
+                    gb_h_btn.click(lambda sd: gb_history(12, sd), [gb_sd], [gb_h_tbl])
+                with gr.Tab("Implementation Patterns"):
+                    from gamebench_history import IMPL_PATTERNS as GB_PATTERNS
+                    for p_ in GB_PATTERNS:
+                        gr.Markdown(f"#### {p_['name']}\n\n{p_['description']}")
+                        gr.Code(value=p_["code"], language="python", label=p_["name"])
+            gr.Markdown(
+                "---\n**Applicable to:** coding-agent evaluation, multi-turn regression testing. "
+                "Related to the evaluation tabs. Illustration only."
+            )
 
     wire_navigation(demo, region_dd, poc_dd, poc_tabs)
 

@@ -1,5 +1,5 @@
 # INBOX — JournalClub.io Paper Scan
-Last updated: 2026-12-25
+Last updated: 2026-12-26
 
 
 
@@ -41,6 +41,52 @@ Last updated: 2026-12-25
 
 
 
+
+
+## New Papers (this run — 2026-12-26)
+
+No JournalClub or AlphaSignal emails since 2026-12-24. Candidates come from the Hugging Face Daily Papers feed (2026-12-25).
+
+### 🎮 [3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements] — Score 8/10
+**Source:** Hugging Face Daily Papers · 2026-12-25
+**Link:** https://arxiv.org/abs/2612.41291
+Benchmark that follows 65 browser-based 3D games through 529 user requests; the request history decides which behaviors each saved build is tested on and what each test expects, avoiding both missed regressions (latest-request-only tests) and false penalties for requested changes (reusing every old test). Direct agent-evaluation topic. **poc_idea:** toy request-history simulator comparing three test policies: latest request only, reuse every old test, history-derived spec
+**Implemented:** Yes — `hf-space/gamebench_history/` · Tab 67 in `hf-space/app.py` (2026-12-26)
+
+### 🧠 [ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLMs] — Score 8/10
+**Source:** Hugging Face Daily Papers · 2026-12-25
+**Link:** https://arxiv.org/abs/2612.32186
+Evicting KV entries in hybrid linear-recurrence/attention models while keeping recurrent state causes repetition loops: carrying state across the eviction seam erases the boundary sink. Inference-efficiency relevant; faithful demo needs a real hybrid checkpoint. Backlog.
+
+### 🔁 [RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents] — Score 7/10
+**Source:** Hugging Face Daily Papers · 2026-12-25
+**Link:** https://arxiv.org/abs/2612.41368
+Recursive self-improvement of the agent harness (Prompt, Plan, Tool, Memory, Compact modules) via a bounded Generate-Analyze-Evolve loop. Overlaps the RSI tabs (POC-063).
+
+### 🔁 [Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate] — Score 6/10
+**Source:** Hugging Face Daily Papers · 2026-12-25
+**Link:** https://arxiv.org/abs/2612.39353
+Platform pairing a Unified Loop and Unified Gate for recursive self-improvement; mostly platform engineering, overlaps the RSI tabs.
+
+### 🧰 [Omni-Agent: Harnessing Agents for Any Modality] — Score 6/10
+**Source:** Hugging Face Daily Papers · 2026-12-25
+**Link:** https://arxiv.org/abs/2612.35524
+Open-source harness letting any LLM read arbitrary data modalities without training. Useful but needs heavy modality tooling.
+
+### 🏢 [Organizational AGI: From Autonomous Agents to Self-Evolving Organizations] — Score 5/10
+**Source:** Hugging Face Daily Papers · 2026-12-25
+**Link:** https://arxiv.org/abs/2612.31967
+Position/survey framing of agent organizations; little to implement.
+
+### 🌍 [WorldVerse: Any Views To Compose, One World To Traverse] — Score 3/10
+**Source:** Hugging Face Daily Papers · 2026-12-25
+**Link:** https://arxiv.org/abs/2612.39578
+Video-diffusion 3D world model. Off-topic for the Lab.
+
+### 🎥 [LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence] — Score 3/10
+**Source:** Hugging Face Daily Papers · 2026-12-25
+**Link:** https://arxiv.org/abs/2612.38897
+Streaming video-LLM; needs a large multimodal model.
 
 ## New Papers (this run — 2026-12-25)
 
