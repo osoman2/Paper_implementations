@@ -1,0 +1,473 @@
+{
+ "fetched_at": "2026-12-26T17:42:10+00:00",
+ "items": [
+  {
+   "source": "huggingface",
+   "date": "2026-12-25",
+   "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+   "url": "https://arxiv.org/abs/2612.41450",
+   "repo": "https://github.com/AgentExams/RSIBench",
+   "signal": "177 upvotes",
+   "summary": "A benchmark tests whether language-model agents can recursively revise their own harnesses and whether those improvements generalize to held-out tasks, revealing model-dependent and uneven transfer."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-25",
+   "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+   "url": "https://arxiv.org/abs/2612.41291",
+   "repo": "https://github.com/suyoumo/3DGameAgentBench",
+   "signal": "140 upvotes",
+   "summary": "Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can penalize a change the user requested. We introduce 3DGameAgentBench, a benchmark that follows 65 browser-based 3D games through 529 user requests. For each saved build, the request history determines which behaviors to test and what each test should expect. We rank agents on the delivered games and replay selected tests across builds to de"
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-25",
+   "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
+   "url": "https://arxiv.org/abs/2612.32186",
+   "repo": "",
+   "signal": "75 upvotes",
+   "summary": "Hybrid language models interleave fixed-size linear recurrence with softmax attention to bound long-context KV-cache memory during serving. Yet evicting historical KV entries while retaining valid recurrent states drives hybrid models into severe repetition loops, whereas pure-attention controls remain stable. Across nine hybrid families, we find that a zero initial linear state maps any boundary word to a shared sink key and a non-zero sink value. Carrying either short-convolution or recurrent state across an eviction seam erases this trigger and strips the boundary sink across layers. Becaus"
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-25",
+   "title": "Omni-Agent: Harnessing Agents for Any Modality",
+   "url": "https://arxiv.org/abs/2612.35524",
+   "repo": "https://github.com/Omni-Verses/Omni-Agent",
+   "signal": "62 upvotes",
+   "summary": "The data that people and instruments produce extend far beyond text, images, audio and video: medical volumes, physiological and seismic signals, radar, 3D scans, and their combinations. Native omni-modal models ingest only 15 of the 126 modalities in the atlas we compile, and coding agents open almost any file yet often misread its content. We present Omni-Agent, an open-source agent harness that lets any LLM perceive, understand and reason over arbitrary modalities without training. It builds on one observation: modalities form an open set, whereas the data forms that carry them are closed. "
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-25",
+   "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
+   "url": "https://arxiv.org/abs/2612.31967",
+   "repo": "https://github.com/NoetixAI/awesome-org-agi",
+   "signal": "59 upvotes",
+   "summary": "General intelligence is reframed as a persistent, self-evolving organization of foundation-model agents that adapts roles, communication, shared memory, and safety rules, with evidence of gains over fixed pipelines and remaining challenges on complex tasks."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-25",
+   "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
+   "url": "https://arxiv.org/abs/2612.39353",
+   "repo": "https://github.com/biuboomc/Multivac-RSI",
+   "signal": "47 upvotes",
+   "summary": "We present Multivac-RSI, a platform for general recursive self-improvement aimed at evolving arbitrary objects toward diverse objectives. Acting as a mediated bridge between improvement algorithms and experimental environments, the platform pairs a Unified Loop with a Unified Gate. The Unified Loop supports flexible composition and dynamic rewriting of evolutionary algorithms. Its self-similar recursive nesting further enables agents to iterate on their own improvement methods. The Unified Gate provides controlled access to heterogeneous devices and operating environments. This standardized bo"
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-25",
+   "title": "WorldVerse: Any Views To Compose, One World To Traverse",
+   "url": "https://arxiv.org/abs/2612.39578",
+   "repo": "https://github.com/YuxueYang1204/WorldVerse",
+   "signal": "36 upvotes",
+   "summary": "Generative world modeling transforms limited observations into a coherent 3D world for traversal across sparse views, continuous trajectories, and multiple routes. View-based models synthesize separated views without guaranteeing trajectory smoothness, whereas trajectory-based video models waste computation on transition frames and weaken consistency across routes and revisits. We introduce WorldVerse, a versatile video-diffusion world model unifying precise camera control, flexible view organization, and consistent cross-view synthesis through three designs. First, frame-wise VAE latents and "
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-25",
+   "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+   "url": "https://arxiv.org/abs/2612.41368",
+   "repo": "",
+   "signal": "33 upvotes",
+   "summary": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering. We address this in RSI-Galaxy (Evolve, Scale and Internalize Harness for General Agents), a recursive self-improvement framework unifying three coupled stages. First, Evolve pins invariant mechanics in a plug-and-play Fixed Main Loop and optimizes five selectively activated modules - Prompt, Plan, Tool, Memory, and Compact - per task via a bounded Generate to Analyze to Evolve loop."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-24",
+   "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+   "url": "https://arxiv.org/abs/2612.39766",
+   "repo": "https://github.com/TIGER-AI-Lab/WebsiteBench",
+   "signal": "231 upvotes",
+   "summary": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance and behavior. The agent can revisit the reference website throughout development but has no access to its source code. We evaluate reconstructions using 46,916 hidden tests covering page responses, visual fidelity, multi-step interactions, and state persistence across restarts. Across eight frontie"
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-24",
+   "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+   "url": "https://arxiv.org/abs/2612.37536",
+   "repo": "",
+   "signal": "213 upvotes",
+   "summary": "MemoraX W1 memory-writing models use two-stage supervised and reinforcement learning with quality and length rewards to produce structured memories, while an Efficient Writer reduces serialized memory tokens and offline distillation enables mode switching."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-24",
+   "title": "Parallelizing Flows for One-Pass Action Generation",
+   "url": "https://arxiv.org/abs/2612.37079",
+   "repo": "https://github.com/ky-ji/OneFlow",
+   "signal": "91 upvotes",
+   "summary": "Flow-based robot policies generate high-quality actions, yet iterative denoising bottlenecks their closed-loop responsiveness. Existing methods accelerate generation by reducing computation, sacrificing either generality or quality. We instead scale test-time computation within a single forward pass, denoising multiple timesteps in parallel. Such parallelism, however, conflicts with the sequential nature of denoising. Our key insight is to amortize the sequential denoising process across replanning steps, enabling the parallel computation of successive action chunks within each forward pass. I"
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-24",
+   "title": "Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning",
+   "url": "https://arxiv.org/abs/2612.32044",
+   "repo": "https://github.com/AMAP-ML/DiGPro",
+   "signal": "64 upvotes",
+   "summary": "A gradient-projection method for LoRA-based multimodal continual instruction tuning reduces catastrophic forgetting by attenuating update components aligned with dominant recent gradient directions."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-24",
+   "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
+   "url": "https://arxiv.org/abs/2612.39625",
+   "repo": "https://github.com/inclusionAI/Agent-Venus",
+   "signal": "58 upvotes",
+   "summary": "As LLM-based agents take on long-horizon tasks in real-world environments, advancing the capability-safety frontier at compact model scales remains challenging. Stronger competence does not ensure safe execution, while safety alignment often incurs a safety tax of over-refusal and capability regressions. We introduce Agent-Venus, a family of intrinsically safe Mixture-of-Experts agents (Agent-Venus-125BA6B and Agent-Venus-35BA3B) spanning diverse agentic domains alongside corresponding execution and content safety. For capability construction, a tri-engine recursive self-improvement loop uses "
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-24",
+   "title": "Confucius4-T3PO: simulTaneous Translation via pareTo Policy Optimization",
+   "url": "https://arxiv.org/abs/2612.36232",
+   "repo": "https://github.com/netease-youdao/Confucius4-T3PO",
+   "signal": "46 upvotes",
+   "summary": "A two-stage pipeline trains a text-to-text simultaneous translation model by constructing segment-aligned streaming supervision and using Pareto-aware trajectory optimization to balance translation quality and latency."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-24",
+   "title": "EmbodiGrade: Benchmarking Embodied Generalization from Lab Skills to Real-World Works",
+   "url": "https://arxiv.org/abs/2612.34004",
+   "repo": "https://github.com/meituan-longcat/EmbodiGrade",
+   "signal": "39 upvotes",
+   "summary": "Scalable pretraining and self-improvement of foundation models are promising approaches to embodied generalization, but current benchmarks rely on abundant task-specific fine-tuning that may mask or even harm generalization. In this work, we decompose embodied generalization into 10 controlled dimensions and introduce EmbodiGrade with three evaluation tracks for few-shot, zero-shot, and in-context learning (ICL). EmbodiGrade includes 568 laboratory tasks (EmbodiGrade-Lab) and 50 real-world work tasks (EmbodiGrade-Real), 95 of them demonstrated, spanning 45 actions over 416 objects, derived fro"
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-24",
+   "title": "Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation",
+   "url": "https://arxiv.org/abs/2612.37032",
+   "repo": "https://github.com/ant-research/Touch-AoE",
+   "signal": "34 upvotes",
+   "summary": "FeelFormer jointly predicts hand pose, surface interaction, contact, and tactile response from egocentric RGB video, improving accuracy and generalizing to novel objects."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-23",
+   "title": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
+   "url": "https://arxiv.org/abs/2612.36899",
+   "repo": "https://github.com/AMAP-ML/WorkX",
+   "signal": "100 upvotes",
+   "summary": "WorkX combines on-device and cloud inference for desktop agents, selecting models per turn and using shared context and device optimizations to cut cloud usage and speed decoding while preserving moderate task performance."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-23",
+   "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+   "url": "https://arxiv.org/abs/2612.35593",
+   "repo": "https://github.com/MiG-NJU/MiniSkydive",
+   "signal": "91 upvotes",
+   "summary": "Computer-use agents (CUAs) are moving toward real-time human-AI desktop collaboration. However, existing open-source CUAs remain turn-based and rely on heavyweight reasoning, failing to meet real-time requirements, whereas emerging full-duplex multimodal models (e.g., MiniCPM-o 4.5) are designed primarily for spoken dialogue and fall short on desktop tasks. This paper presents MiniSkydive, a training-free full-duplex agent for real-time computer use and interaction. MiniSkydive is based on three core designs. First, we decouple continuous audio-visual perception from action execution, allowing"
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-23",
+   "title": "med-e1: Towards Building Action Infrastructure for Medical Agents by Recursive Self-Improvement",
+   "url": "https://arxiv.org/abs/2612.35112",
+   "repo": "https://github.com/uni-medical/med-e1",
+   "signal": "64 upvotes",
+   "summary": "Tackling a clinical task often requires a medical agent to consult reference sources and to judge whether their recommendations apply to the patient at hand. The sources, the tools that reach them and the clinical skills that guide their use form the agent's action infrastructure. However, building and maintaining such infrastructure by hand becomes impractical as an agent covers more specialties and tasks. To address this, we present med-e1, a plugin library that pairs stepwise clinical skills with 15 tools for consulting 75 reference sources, and the evolution engine that built it through pl"
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-23",
+   "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
+   "url": "https://arxiv.org/abs/2612.35514",
+   "repo": "",
+   "signal": "60 upvotes",
+   "summary": "We study agentic humanoid robot learning through self-improving motion synthesis, leveraging coding agents' reasoning, tool use, and continual learning. Our approach rests on three insights: (1) high-DoF whole-body motion can be produced by editable code, (2) comparing kinematic references with physical execution reveals kinematic-dynamic mismatches, and (3) language-only recursive self-improvement distills verified reflections, tools, and skills into transferable context without weight updates. We present SIMON, built on code as self-improving motion synthesis: it writes 50 Hz whole-body moti"
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-23",
+   "title": "AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles",
+   "url": "https://arxiv.org/abs/2612.30173",
+   "repo": "",
+   "signal": "46 upvotes",
+   "summary": "Agentic robotics pairs foundation models with structured runtime harnesses to plan, invoke skills, and recover from failures without task-specific retraining. Existing systems typically target single-episode, object-centric manipulation with fixed goals and allow execution to pause during deliberation. Robots with proactive standing roles in open spaces shared with people must operate continuously as people come and go. Such roles include engaging passersby, welcoming customers at storefronts, and guiding visitors. The environment continues to change while the robot deliberates, and people may"
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-23",
+   "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
+   "url": "https://arxiv.org/abs/2612.37744",
+   "repo": "https://github.com/Transl9/Nested-MoE",
+   "signal": "44 upvotes",
+   "summary": "Mixture-of-experts (MoE) models activate few experts per token yet keep all routed experts in memory, so one fixed checkpoint cannot serve diverse memory budgets. Training separate checkpoints per tier multiplies storage, whereas width-sliced supernets distort pretrained projections, one-shot pruners break reasoning closure, and conventional joint distillation can disrupt correct predictions at smaller budgets. We present Nested-MoE, a lightweight two-stage framework that adapts one pretrained MoE into a strictly nested family of intact-expert sub-models across memory budgets. First, recalibra"
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-23",
+   "title": "Looping Can Improve LLM Self-Assessment",
+   "url": "https://arxiv.org/abs/2612.36998",
+   "repo": "https://github.com/ShiyuNee/LoopConf",
+   "signal": "39 upvotes",
+   "summary": "Increasing recurrent computation in looped large language models improves confidence calibration and discrimination more cost-effectively than extending explicit reasoning, although overconfidence remains."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-23",
+   "title": "BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout",
+   "url": "https://arxiv.org/abs/2612.35410",
+   "repo": "https://github.com/LiixTT/BeyondDRC",
+   "signal": "37 upvotes",
+   "summary": "A new benchmark evaluates LLM-generated analog circuit layouts beyond basic verification, showing that most passing layouts still degrade under physical stress tests, while concise guidelines reduce these losses more effectively than visual feedback or in-loop diagnostics."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-22",
+   "title": "Self-Managing Agent Teams Achieve Collective Intelligence",
+   "url": "https://arxiv.org/abs/2612.34628",
+   "repo": "",
+   "signal": "203 upvotes",
+   "summary": "Self-managing language model agent teams that collectively organize roles and shared context outperform independent, orchestrator-led, and fixed decentralized teams and can build an SMT solver that beats competition winners."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-22",
+   "title": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery",
+   "url": "https://arxiv.org/abs/2612.18102",
+   "repo": "https://github.com/cyberplayground-bench/cyberplayground",
+   "signal": "141 upvotes",
+   "summary": "A controllable, realistic benchmark of synthesized vulnerabilities across real open-source projects evaluates LLM agents on repository-level vulnerability discovery and exposes bottlenecks in exploration, identification, and exhaustiveness."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-22",
+   "title": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality",
+   "url": "https://arxiv.org/abs/2612.33656",
+   "repo": "https://github.com/GigaCode-AI/MegaCode-Embeddings",
+   "signal": "114 upvotes",
+   "summary": "A unified LLM-judged evaluation protocol and a 193M-pair semantically curated dataset enable code retrieval embedding models to outperform larger baselines."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-22",
+   "title": "Ichnia: From General to Medical Deep Research",
+   "url": "https://arxiv.org/abs/2612.34550",
+   "repo": "https://github.com/AQ-MedAI/Ichnia",
+   "signal": "53 upvotes",
+   "summary": "Ichnia is a family of 35B-A3B agents for general and medical deep research that maintain structured research states and are trained with supervised fine-tuning and reinforcement learning to improve evidence synthesis and guideline revision."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-22",
+   "title": "LLScenes: A Dataset of High-Fidelity 3D Scenes Modeled Agentically from Real-World Scans",
+   "url": "https://arxiv.org/abs/2612.34577",
+   "repo": "https://github.com/lllab-org/llscenes",
+   "signal": "45 upvotes",
+   "summary": "We present LLScenes, a collection of editable 3D scenes reconstructed from images of real environments. The models reproduce the captured views and provide a starting point for physical simulation. The first release includes 1,000 outdoor scenes from DL3DV and 1,000 indoor scenes from ScanNet++. For each scene, a coding agent estimates the layout from multiple views and writes Python code to construct the geometry, assign materials, and set up lighting. It then renders the scene from the original camera viewpoints and compares the results with the source images to guide further revisions. We r"
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-22",
+   "title": "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges",
+   "url": "https://arxiv.org/abs/2612.31362",
+   "repo": "https://github.com/spatial-agi/awesome-spatial-intelligence",
+   "signal": "43 upvotes",
+   "summary": "The pursuit of spatial intelligence, i.e., enabling agents to perceive, represent, reason about, and act within complex environments, is a foundational pillar on the path toward Artificial General Intelligence (AGI). From embodied perception to multimodal understanding and interactive world modeling, spatial intelligence spans a broad range of research domains and applications. This handbook offers a systematic and forward-looking overview of spatial intelligence, bridging insights across computer vision, natural language processing, 3D/4D modeling, robotics, and cognitive reasoning. We organi"
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-22",
+   "title": "CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation",
+   "url": "https://arxiv.org/abs/2612.34071",
+   "repo": "https://github.com/cyw-3d/CoSiT",
+   "signal": "39 upvotes",
+   "summary": "A real-to-sim-to-real framework uses a vision-language agent and an autoregressive video diffusion renderer to generate photorealistic simulated experience, improving real-robot policy execution by reducing action segments and active execution time."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-22",
+   "title": "Keep Moving, Robot",
+   "url": "https://arxiv.org/abs/2612.35234",
+   "repo": "https://github.com/SuhZhang/AsyncRUA",
+   "signal": "38 upvotes",
+   "summary": "AsyncRUA is an asynchronous framework for vision-language robot-use agents that uses speculative forecasting, command correction, and motion blending to improve motion continuity and smoothness while maintaining comparable success rates."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-21",
+   "title": "Demystifying Thinking With Images",
+   "url": "https://arxiv.org/abs/2612.12272",
+   "repo": "https://github.com/Irisicy4/DemystifyingTWI",
+   "signal": "127 upvotes",
+   "summary": "Systematic ablations reveal that Thinking With Images functions primarily as a learned resolution gap-filling strategy rather than a general reasoning scaffold, with gains tied to resolution mismatch and crop feedback."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-21",
+   "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
+   "url": "https://arxiv.org/abs/2612.31363",
+   "repo": "https://github.com/Wang-pengfei/WorldMirror-3",
+   "signal": "86 upvotes",
+   "summary": "Delta3R uses frame-wise delta attention and anchored sliding-window attention to perform streaming 3D reconstruction with bounded memory, improving pose and geometry accuracy on SpatialBench Dense."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-21",
+   "title": "Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents",
+   "url": "https://arxiv.org/abs/2612.10994",
+   "repo": "https://github.com/Recursive-Task-Evolution/recursive-task-evolution.github.io",
+   "signal": "62 upvotes",
+   "summary": "A recursive task-evolution method uses an agent's failed attempts and intermediate states to generate new training tasks, improving terminal-agent performance on Terminal-Bench 2.1."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-21",
+   "title": "Can Video Generation Models Really Learn to Reason?",
+   "url": "https://arxiv.org/abs/2612.19990",
+   "repo": "https://github.com/VideoGym/VideoGym",
+   "signal": "61 upvotes",
+   "summary": "Post-training alone does not make video generation models learn generalizable visual reasoning; they improve only on familiar task patterns and fail on unseen or combined-rule tasks, suggesting that large-scale pretraining on visual reasoning tasks is needed."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-21",
+   "title": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
+   "url": "https://arxiv.org/abs/2612.28863",
+   "repo": "https://github.com/TraceLite-AI/TwinEnv-Bench",
+   "signal": "45 upvotes",
+   "summary": "Modern software and terminal agents are post-trained and evaluated inside uniform \"greenhouse\" containers with permissive defaults, creating a structural train-inference environment mismatch that hides whether models can genuinely adapt to heterogeneous hosts. We introduce TwinEnv-Bench, a counterfactual benchmark of 93 scripting, systems, and data-engineering tasks paired across baseline and single-variable shifted Linux sandboxes under identical explicit-contract prompts, workspaces, and host-isolated verifiers, contrasting error-surfacing interactive-exposed shifts against sample-silent yet"
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-21",
+   "title": "Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training",
+   "url": "https://arxiv.org/abs/2612.29491",
+   "repo": "",
+   "signal": "36 upvotes",
+   "summary": "Web2LongTraj mines natural web corpora into source-grounded long-horizon agent trajectories and expands them with AnchorStretch and ArtifactStitch, enabling mid-training of Olmo-3 models that improves tool calling, multi-step interaction, long-horizon memory, and coding while preserving general capabilities."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-21",
+   "title": "PrimePCB: Can Autonomous Agents Achieve Physical Design Closure for Circuit Boards?",
+   "url": "https://arxiv.org/abs/2612.31262",
+   "repo": "",
+   "signal": "33 upvotes",
+   "summary": "While autonomous agents increasingly master software code and symbolic reasoning, synthesizing physical hardware remains an uncrossed chasm. Real-world printed circuit boards (PCBs) require agents to jointly navigate discrete spatial placement and continuous topological routing under unforgiving multi-physics constraints; yet prior benchmarks freeze components at human coordinates or evaluate 2D routing in isolation, obscuring how spatial layouts dictate pin escape, dynamic signal return, and 3-D packaging. To bridge this gap, we present PrimePCB, a benchmark derived from real-world open hardw"
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-21",
+   "title": "WorldMirror 3: Scalable Feed-Forward 3D Reconstruction with Geometry-Aware Sparse Attention",
+   "url": "https://arxiv.org/abs/2612.30758",
+   "repo": "",
+   "signal": "23 upvotes",
+   "summary": "WorldMirror 3 is a feed-forward reconstruction model that uses layer-wise attention allocation and geometry-aware sparse attention to scale accurately and efficiently to large scenes with thousands of views, enhanced by self-distillation for generalization."
+  },
+  {
+   "source": "github",
+   "date": "2026-12-19",
+   "title": "Sudhendra/pretrain-index: Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
+   "url": "https://github.com/Sudhendra/pretrain-index",
+   "repo": "https://github.com/Sudhendra/pretrain-index",
+   "signal": "1817 stars",
+   "summary": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP"
+  },
+  {
+   "source": "github",
+   "date": "2026-12-25",
+   "title": "context-dot-dev/blood-browser: A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+   "url": "https://github.com/context-dot-dev/blood-browser",
+   "repo": "https://github.com/context-dot-dev/blood-browser",
+   "signal": "1647 stars",
+   "summary": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file"
+  },
+  {
+   "source": "github",
+   "date": "2026-12-21",
+   "title": "pingdotgg/t3os: An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
+   "url": "https://github.com/pingdotgg/t3os",
+   "repo": "https://github.com/pingdotgg/t3os",
+   "signal": "1231 stars",
+   "summary": "An OS for your agents. Pretty sloppy. Early alpha. Be careful."
+  },
+  {
+   "source": "github",
+   "date": "2026-12-20",
+   "title": "qybaihe/skyphone: Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
+   "url": "https://github.com/qybaihe/skyphone",
+   "repo": "https://github.com/qybaihe/skyphone",
+   "signal": "1217 stars",
+   "summary": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time."
+  },
+  {
+   "source": "github",
+   "date": "2026-12-20",
+   "title": "thom-heinrich/piratecontextprotocol: A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do. Created by Thom Heinrich.",
+   "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+   "repo": "https://github.com/thom-heinrich/piratecontextprotocol",
+   "signal": "1042 stars",
+   "summary": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do. Created by Thom Heinrich."
+  },
+  {
+   "source": "github",
+   "date": "2026-12-22",
+   "title": "erfanzar/inferrax: Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
+   "url": "https://github.com/erfanzar/inferrax",
+   "repo": "https://github.com/erfanzar/inferrax",
+   "signal": "835 stars",
+   "summary": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM"
+  },
+  {
+   "source": "github",
+   "date": "2026-12-23",
+   "title": "zeeekh35k/deepseek-pojia: deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
+   "url": "https://github.com/zeeekh35k/deepseek-pojia",
+   "repo": "https://github.com/zeeekh35k/deepseek-pojia",
+   "signal": "685 stars",
+   "summary": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。"
+  },
+  {
+   "source": "github",
+   "date": "2026-12-22",
+   "title": "OnlyTerp/TerpPilot: Talk to your PC. It does the rest. Open source voice assistant that uses your Windows apps with you.",
+   "url": "https://github.com/OnlyTerp/TerpPilot",
+   "repo": "https://github.com/OnlyTerp/TerpPilot",
+   "signal": "537 stars",
+   "summary": "Talk to your PC. It does the rest. Open source voice assistant that uses your Windows apps with you."
+  },
+  {
+   "source": "github",
+   "date": "2026-12-23",
+   "title": "danielwh2/dormer: A deterministic rendering engine in Rust, with WebKit views and hardware media for macOS.",
+   "url": "https://github.com/danielwh2/dormer",
+   "repo": "https://github.com/danielwh2/dormer",
+   "signal": "438 stars",
+   "summary": "A deterministic rendering engine in Rust, with WebKit views and hardware media for macOS."
+  },
+  {
+   "source": "github",
+   "date": "2026-12-22",
+   "title": "ZackO2o/WenFeng: WenFeng v1.15.0 — Zero-Crate Pure Rust + CUDA sm_121a 0-ULP Lossless Engine for 4x DGX Spark (GB10): 17.5K tok/s SP4 Peak, 1M Cold 73.87s, C=32 414.0 tok/s Record, 25-Group Pitfall Zero-Out, Chunked Multi-Image RDMA, 3-Regime Context Guard & 271/271 0-Spill SASS",
+   "url": "https://github.com/ZackO2o/WenFeng",
+   "repo": "https://github.com/ZackO2o/WenFeng",
+   "signal": "418 stars",
+   "summary": "WenFeng v1.15.0 — Zero-Crate Pure Rust + CUDA sm_121a 0-ULP Lossless Engine for 4x DGX Spark (GB10): 17.5K tok/s SP4 Peak, 1M Cold 73.87s, C=32 414.0 tok/s Record, 25-Group Pitfall Zero-Out, Chunked Multi-Image RDMA, 3-Regime Context Guard & 271/271 0-Spill SASS"
+  },
+  {
+   "source": "github",
+   "date": "2026-12-22",
+   "title": "malhotradarya/chatdev: Chatdev; multi-agent software development framework in Python; role-based agent teams, chat-chain workflows and task decomposition for building apps. Developers and AI researchers.",
+   "url": "https://github.com/malhotradarya/chatdev",
+   "repo": "https://github.com/malhotradarya/chatdev",
+   "signal": "379 stars",
+   "summary": "Chatdev; multi-agent software development framework in Python; role-based agent teams, chat-chain workflows and task decomposition for building apps. Developers and AI researchers."
+  },
+  {
+   "source": "github",
+   "date": "2026-12-22",
+   "title": "krishnaghosh502/refact-ai: Refract AI is an AI coding assistant that reviews and refactors code across your repositories. Supports automated pull request review, multi-file refactoring, and inline code suggestions in editors on Windows.",
+   "url": "https://github.com/krishnaghosh502/refact-ai",
+   "repo": "https://github.com/krishnaghosh502/refact-ai",
+   "signal": "375 stars",
+   "summary": "Refract AI is an AI coding assistant that reviews and refactors code across your repositories. Supports automated pull request review, multi-file refactoring, and inline code suggestions in editors on Windows."
+  }
+ ]
+}
