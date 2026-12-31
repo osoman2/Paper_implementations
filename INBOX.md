@@ -1,5 +1,5 @@
 # INBOX — JournalClub.io Paper Scan
-Last updated: 2026-12-30
+Last updated: 2026-12-31
 
 
 
@@ -45,6 +45,57 @@ Last updated: 2026-12-30
 
 
 
+
+
+## New Papers (this run — 2026-12-31)
+
+No JournalClub or AlphaSignal emails since 2026-12-28. Candidates come from the Hugging Face Daily Papers feed and the new GitHub repos feed (2026-12-30). One paper scored 8 and was implemented.
+
+### 📏 [Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement] — Score 8/10
+**Source:** Hugging Face Daily Papers · 2026-12-30
+**Link:** https://arxiv.org/abs/2612.43788
+Plug-in validation that sets the evaluation budget from observed score differences and noise: early rejection plus a learned stop gate. Reports 35% fewer evaluation tokens with comparable test gains. Directly about agent evaluation cost. Overlaps Tab 63 (RSI-Exam) on self-improvement evaluation, but adds budget allocation.
+**Implemented:** Yes — `hf-space/ruler_si/` · Tab 68 in `hf-space/app.py` (2026-12-31)
+
+### 🛠️ [When Agents Can Rewrite Model Weights] — Score 7/10
+**Source:** Hugging Face Daily Papers · 2026-12-30
+**Link:** https://arxiv.org/abs/2612.44245
+Coding agents edit model weights without gradients; format control and training-fault repair work, reasoning gains do not (a repetition bug explained much of a reported MATH-500 gain). Applicable agent-evaluation lesson, less central to production pipelines.
+
+### 🤖 [HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services] — Score 6/10
+**Source:** Hugging Face Daily Papers · 2026-12-30
+**Link:** https://arxiv.org/abs/2612.43893
+Multimodal agent model with system-level policy-adherence control, tested on Korean web-agent and tool-use benchmarks. Mostly a model report.
+
+### 🎬 [CodeWorld-Bench: Evaluating Code-to-Video Pipelines from Scene Construction to Video Synthesis] — Score 4/10
+**Source:** Hugging Face Daily Papers · 2026-12-30
+**Link:** https://arxiv.org/abs/2612.45348
+Benchmark for code-to-video generation. Video focus; a coding-agent angle only. Overlaps VideoRSI.
+
+### 🎬 [PixelWorld: Physically Consistent Video Generation with Pixel Programming] — Score 3/10
+**Source:** Hugging Face Daily Papers · 2026-12-30
+**Link:** https://arxiv.org/abs/2612.47147
+Training-free video generation where an LLM writes code that outputs frames. Video generation, little for the Lab.
+
+### 🎬 [YiMu: Direct Your Avatar in Real Time with Versatile Control] — Score 3/10
+**Source:** Hugging Face Daily Papers · 2026-12-30
+**Link:** https://arxiv.org/abs/2612.45409
+Real-time audiovisual avatar generation. Not an AI-engineering topic for the Lab.
+
+### 🤖 [One Trajectory, Many Worlds: Scaling Robot Video-Action Data with Quality-Aware Generative Re-Rendering] — Score 3/10
+**Source:** Hugging Face Daily Papers · 2026-12-30
+**Link:** https://arxiv.org/abs/2612.43752
+Robot manipulation data augmentation with generated video. Robotics, out of scope.
+
+### 🖐️ [HandCrafter: Monocular 3D Hand Motion Reconstruction with Multi-View Video Diffusion Priors] — Score 2/10
+**Source:** Hugging Face Daily Papers · 2026-12-30
+**Link:** https://arxiv.org/abs/2612.45443
+3D hand reconstruction. Not relevant.
+
+### 🎮 [wet-pixels: dynamic lighting toolkit for pixel art in Godot] — Score 2/10
+**Source:** GitHub new repos · 2026-12-30
+**Link:** https://github.com/DeadInternetStudios/wet-pixels
+Game-engine lighting toolkit with an agent skill. Not relevant.
 
 ## New Papers (this run — 2026-12-30)
 
