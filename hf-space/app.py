@@ -9453,6 +9453,42 @@ with gr.Blocks(title="Vector Ridge Lab — POC demos", theme=LAB_THEME, css=LAB_
                 "---\n**Applicable to:** coding-agent evaluation, multi-turn regression testing. "
                 "Related to the evaluation tabs. Illustration only."
             )
+        with poc_tab("Ruler-SI: why evaluation noise should decide how long to validate a candidate"):
+            gr.Markdown(
+                "## Ruler-SI: why evaluation noise should decide how long to validate a candidate\n"
+                "*Source: Hugging Face Daily Papers · 2026-12-30 · Score 8/10*\n\n"
+                "Ruler-SI is a plug-in validation framework for self-improving agents that allocates evaluation "
+                "budget from the observed score difference and the evaluation noise, rejecting weak candidates "
+                "early and stopping once more tasks are unlikely to change the decision. This demo uses toy "
+                "candidates and a plain standard-error rule instead of the paper's learned gate, to show the "
+                "budget-versus-accuracy trade-off."
+            )
+            with gr.Tabs():
+                with gr.Tab("Findings"):
+                    from ruler_si import FINDINGS as RS_CARDS
+                    for card in RS_CARDS:
+                        gr.Markdown(f"### {card['name']}\n\n{card['body']}")
+                with gr.Tab("Validation Budget Simulator"):
+                    from ruler_si import simulate as rs_simulate
+                    with gr.Row():
+                        rs_n = gr.Number(value=200, label="Candidates")
+                        rs_b = gr.Number(value=100, label="Task cap per candidate")
+                        rs_z = gr.Number(value=1.0, label="Evaluation noise (0-5)")
+                        rs_sd = gr.Number(value=0, label="Seed")
+                    rs_btn = gr.Button("Simulate")
+                    rs_txt = gr.Markdown()
+                    rs_tbl = gr.Dataframe(value=[], headers=["Policy", "Tasks per candidate", "Wrong decisions", "Accuracy %"],
+                                          interactive=False)
+                    rs_btn.click(rs_simulate, [rs_n, rs_b, rs_z, rs_sd], [rs_txt, rs_tbl])
+                with gr.Tab("Implementation Patterns"):
+                    from ruler_si import IMPL_PATTERNS as RS_PATTERNS
+                    for p_ in RS_PATTERNS:
+                        gr.Markdown(f"#### {p_['name']}\n\n{p_['description']}")
+                        gr.Code(value=p_["code"], language="python", label=p_["name"])
+            gr.Markdown(
+                "---\n**Applicable to:** self-improving agents, agent evaluation budgets. "
+                "Related to Tab 63 (RSI-Exam). Illustration only."
+            )
 
     wire_navigation(demo, region_dd, poc_dd, poc_tabs)
 
