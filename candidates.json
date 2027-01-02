@@ -1,0 +1,392 @@
+{
+ "fetched_at": "2027-01-02T18:28:32+00:00",
+ "items": [
+  {
+   "source": "huggingface",
+   "date": "2027-01-01",
+   "title": "MetaEnv: Learning to Build an Agent-Native World",
+   "url": "https://arxiv.org/abs/2612.39189",
+   "repo": "https://github.com/Violet24K/MetaEnv",
+   "signal": "53 upvotes",
+   "summary": "While much of AI agent research asks how agents can adapt to the real world, the world is not necessarily well-suited to AI agents. We advance an alternative perspective that the world itself can be adapted to better support AI agents. We introduce Agentic World Optimization, a new optimization paradigm that adapts the interconnected ecosystem of human-oriented environments to the distinct capabilities and constraints of AI agents. As an initial step toward realizing this paradigm in existing human-oriented environments, we introduce MetaEnv, an experience-guided framework that uses shared hum"
+  },
+  {
+   "source": "huggingface",
+   "date": "2027-01-01",
+   "title": "ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction",
+   "url": "https://arxiv.org/abs/2612.48539",
+   "repo": "",
+   "signal": "47 upvotes",
+   "summary": "A framework improves open-weight vision-language models' indoor scene reconstruction by using a dedicated 3D object model for posed meshes and a coding agent for the remaining scene elements, yielding better rendering and depth accuracy."
+  },
+  {
+   "source": "huggingface",
+   "date": "2027-01-01",
+   "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
+   "url": "https://arxiv.org/abs/2612.51192",
+   "repo": "https://github.com/jyzhang1208/DreamOne",
+   "signal": "44 upvotes",
+   "summary": "A test-time self-improvement framework uses video generation and understanding from world-action models to imagine and select successful future videos for finetuning, improving robotic action generalization to unseen tasks without extra action demonstrations."
+  },
+  {
+   "source": "huggingface",
+   "date": "2027-01-01",
+   "title": "ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design",
+   "url": "https://arxiv.org/abs/2612.49973",
+   "repo": "https://github.com/SlowGuess/Abforge",
+   "signal": "32 upvotes",
+   "summary": "Ablation studies test which components of a method are responsible for its results. Designing one requires two decisions: what to test, and how to test it with a controlled comparison that changes only the target factor. We formulate these decisions as two tasks, Ablation Objective Identification and Ablation Experiment Synthesis, and present ABForge, a post-training framework for both. ABForge reconstructs complete ablation specifications from papers, recovering the baselines and protocols that ablation sections leave out, and synthesizes reasoning traces with an audit loop: a generator that "
+  },
+  {
+   "source": "huggingface",
+   "date": "2027-01-01",
+   "title": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?",
+   "url": "https://arxiv.org/abs/2612.44359",
+   "repo": "https://github.com/NJUNLP/webProgramBench",
+   "signal": "26 upvotes",
+   "summary": "A new execution-based benchmark evaluates whether large language models can reconstruct complete live applications from scratch via black-box interaction, revealing that current frontier models fall short of near-complete reconstruction."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-31",
+   "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
+   "url": "https://arxiv.org/abs/2612.48821",
+   "repo": "https://github.com/Accio-org/SkyCUA",
+   "signal": "125 upvotes",
+   "summary": "Computer-use agents rely on vision-language models to map screenshots to actions. Generating a reasoning trace before every click delays execution. We introduce SkyCUA, a dual-speed framework that learns direct action prediction while preserving explicit reasoning on a shared frozen backbone. First, learned thinking slots and structured heads let a fast policy predict clicks in one forward pass. Second, we distill a slow teacher's pre-action hidden state into the fast action slot so the fast policy can act without generating a rationale. Third, fast-slow collaboration routes difficult steps to"
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-31",
+   "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+   "url": "https://arxiv.org/abs/2612.47164",
+   "repo": "https://github.com/worv-ai/WoRV-0",
+   "signal": "121 upvotes",
+   "summary": "A compact 9B vision-language model trained in simulation achieves high robot-control success by remembering, reasoning, and acting via Adaptive Keypose while using far less training compute than PEAR."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-31",
+   "title": "Omni Agents' Last Exam",
+   "url": "https://arxiv.org/abs/2612.48994",
+   "repo": "https://github.com/NJU-LINK/OmniALE",
+   "signal": "108 upvotes",
+   "summary": "While multimodal foundation models and autonomous agents advance rapidly in joint audio-visual perception and tool execution, their ability to independently complete real-world professional audio-visual workflows remains largely unexplored. Existing benchmarks focus mainly on audio-visual question answering, software tasks without joint audio-visual necessity, or isolated media edits, failing to capture the interdependent decisions and production standards required in practice. To bridge this gap, we introduce Omni Agents' Last Exam (OmniALE), a benchmark of 88 long-horizon professional audio-"
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-31",
+   "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
+   "url": "https://arxiv.org/abs/2612.45391",
+   "repo": "https://github.com/merrick-lei/reelvolve",
+   "signal": "78 upvotes",
+   "summary": "Reelvolve is a recursively self-evolving code-video agent framework that uses controlled experiments and hierarchical program evolution to improve spatiotemporal control and video quality, with a new benchmark CVRSI-Bench."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-31",
+   "title": "Learning the dynamics of clinical trajectories during hospitalization",
+   "url": "https://arxiv.org/abs/2612.47620",
+   "repo": "",
+   "signal": "70 upvotes",
+   "summary": "LYNIC is a medical world model pretrained on large-scale inpatient clinical event data that learns unified patient representations via self-supervised prediction of next-event timing and embeddings, enabling generalizable clinical prediction, retrieval, and search across tasks."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-31",
+   "title": "Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use",
+   "url": "https://arxiv.org/abs/2612.48633",
+   "repo": "",
+   "signal": "47 upvotes",
+   "summary": "We present Youtu-VL-GUI, an open GUI-only computer-use agent that uses a compact model and controls macOS, Windows, and Ubuntu through screenshots, a mouse, and a keyboard alone. Large language models are increasingly asked not only to answer questions but to operate computers, and existing efforts follow two routes: CLI-oriented agents act through shells, scripts, and command-line tools, whereas GUI-oriented agents perceive the screen and act with a mouse and keyboard. We pursue the GUI route because it requires nothing beyond the interface software already offers to humans, while placing the"
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-31",
+   "title": "PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models",
+   "url": "https://arxiv.org/abs/2612.47191",
+   "repo": "https://github.com/luo0207/PreciseGen",
+   "signal": "41 upvotes",
+   "summary": "Existing unified multimodal models (UMMs) struggle with fine-grained image generation and editing, such as multi-object composition and precise spatial manipulation. This limitation mainly stems from an internal capability disconnect: although the understanding tower exhibits strong visual grounding and planning, UMMs lack an effective mechanism to transfer these priors to the generation tower for precise synthesis. To bridge this gap, we propose PreciseGen, a Plan-and-Execute framework where the understanding tower constructs an explicit object-level plan of bounding box coordinates and capti"
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-31",
+   "title": "R-DiT: Recursive Diffusion Transformers",
+   "url": "https://arxiv.org/abs/2612.48479",
+   "repo": "https://github.com/cosmosjhj/R-DiT",
+   "signal": "29 upvotes",
+   "summary": "Recursive Diffusion Transformer adds recursion depth as a compute-scaling axis through shared Transformer blocks and time-adaptive recursion, improving quality-compute-parameter trade-offs across image, language, and molecular diffusion."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-30",
+   "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
+   "url": "https://arxiv.org/abs/2612.45409",
+   "repo": "https://github.com/YiMu-VidGen/YiMu",
+   "signal": "119 upvotes",
+   "summary": "A family of interactive video generation models, starting with YiMu v1, enables real-time audiovisual avatar generation with synchronized speech and video controlled by text instructions."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-30",
+   "title": "When Agents Can Rewrite Model Weights",
+   "url": "https://arxiv.org/abs/2612.44245",
+   "repo": "https://github.com/Xxxxxsun/weight-space-programming",
+   "signal": "102 upvotes",
+   "summary": "Can an LLM agent improve a model's performance by directly editing its weights? Testing coding agents without gradients, we found improving reasoning difficult: fixing a repetition bug accounted for much of a previously reported gain on MATH-500. Agents had more success controlling reply format, repairing training faults and restructuring architectures. GPT-6.3 achieved 95.6% mean compliance across five output rules, and across twelve damaged RL runs recovered 78.2% of the lost score, compared with 23.5% for a fixed script. In an 800M model, editing about a thousand weights nearly eliminated p"
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-30",
+   "title": "Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement",
+   "url": "https://arxiv.org/abs/2612.43788",
+   "repo": "https://github.com/zmli6/ruler-si",
+   "signal": "52 upvotes",
+   "summary": "Reliable evaluation is central to self-improving agents. However, evaluation noise makes it difficult to distinguish genuine improvements from random fluctuations. Existing validation strategies often rely on predefined acceptance criteria or fixed evaluation budgets. Yet evaluation noise varies widely across models and benchmarks. Even within the same setting, some candidates require far more evaluation tasks than others to reach a reliable decision. Motivated by these observations, we propose Ruler-SI, a plug-in validation framework that adaptively allocates evaluation budgets based on obser"
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-30",
+   "title": "HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services",
+   "url": "https://arxiv.org/abs/2612.43893",
+   "repo": "",
+   "signal": "41 upvotes",
+   "summary": "HyperCLOVA X OMNI is a cost-efficient multimodal agent that processes text, images, video, and audio, returns text and tool calls, and performs strongly on Korean web-agent and tool-use benchmarks while improving policy adherence through system-level control."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-30",
+   "title": "HandCrafter: Monocular 3D Hand Motion Reconstruction with Multi-View Video Diffusion Priors",
+   "url": "https://arxiv.org/abs/2612.45443",
+   "repo": "",
+   "signal": "37 upvotes",
+   "summary": "HandCrafter reconstructs 3D hand motion from monocular hand-object interaction videos by generating complementary viewpoints with a geometry foundation model and video diffusion, then decoding MANO parameters from multi-view diffusion representations under mixed multi-view and monocular supervision."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-30",
+   "title": "DesignX: Coding and Generation for Recommendation-Based Visual Design",
+   "url": "https://arxiv.org/abs/2612.43775",
+   "repo": "https://github.com/Aixio-AI/DesignX",
+   "signal": "33 upvotes",
+   "summary": "DesignX is a recommendation-based visual design agent that enables professional design creation and decomposes raster images into editable raster, vector, and text elements using a vision-language model, an RGBA diffusion transformer, and a text-attribute predictor."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-30",
+   "title": "CodeWorld-Bench: Evaluating Code-to-Video Pipelines from Scene Construction to Video Synthesis",
+   "url": "https://arxiv.org/abs/2612.45348",
+   "repo": "https://github.com/YiMu-VidGen/CodeWorld-Bench",
+   "signal": "24 upvotes",
+   "summary": "CodeWorld-Bench evaluates code-to-video generation by pairing intended shot recordings with editable reference programs, measuring task satisfaction and guide fidelity across coding agents and video generators."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-30",
+   "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
+   "url": "https://arxiv.org/abs/2612.47147",
+   "repo": "https://github.com/Sphere-AI-Lab/PixelWorld",
+   "signal": "23 upvotes",
+   "summary": "Video generators produce visually realistic videos, yet still struggle with physical consistency. To better model physics, recent hybrid approaches decouple 3D simulation from diffusion rendering, but 3D scene construction can distort geometry or materials and downstream diffusion can still alter the prescribed motion. We observe that LLMs can write code not only to model a scene and its physical dynamics, but also to directly output the resulting RGB frames. Building on this observation, we introduce PixelWorld, a simple, training-free framework for pixel programming, in which an LLM writes a"
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-29",
+   "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
+   "url": "https://arxiv.org/abs/2612.45408",
+   "repo": "https://github.com/OpenGWM/GWM-Elysium",
+   "signal": "342 upvotes",
+   "summary": "Real-time interactive world modeling requires reasoning about how the world evolves and rendering these changes with rich audiovisual detail while maintaining consistency across interactions. Bridging this gap between intelligent planning and continuous generation remains a central challenge, as conventional generative models are primarily designed for offline synthesis. To address this challenge, we present GWM-Elysium-v1, an Agent-Driven Real-Time Omni Streaming Interactive World Model that unifies agent-based planning with real-time audiovisual generation. At its core, we co-design the Omni"
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-29",
+   "title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
+   "url": "https://arxiv.org/abs/2612.44721",
+   "repo": "https://github.com/inclusionAI/LLaDA3.0-Live",
+   "signal": "85 upvotes",
+   "summary": "We introduce LLaDA3.0-Live, an open-source full-duplex speech-to-speech model integrating a streaming audio encoder, a 7.9B mixture-of-experts language backbone Thinker (1.3B active), and an expressive streaming audio decoder (Talker). Designed for real-time interaction, it aligns perception, generation, and delegation along a unified causal timeline to handle pauses, backchannels, and interruptions. For advanced delegation such as search and computer-use agents, it decouples dialogue from background execution and information integration. To reduce latency, Thinker jointly optimizes autoregres"
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-29",
+   "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
+   "url": "https://arxiv.org/abs/2612.45387",
+   "repo": "https://github.com/y-y-sheng/Look-Ahead-Together-Act-Locally",
+   "signal": "36 upvotes",
+   "summary": "A multi-robot manipulation framework separates coordination from control using a shared predictive Brain that aligns with future multi-view 3D features and guides independently adapted single-robot Action Experts, achieving high success while preserving modularity."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-29",
+   "title": "TerraWeld: Persistent 3D Worlds from Imperfect Generated Views",
+   "url": "https://arxiv.org/abs/2612.42213",
+   "repo": "",
+   "signal": "30 upvotes",
+   "summary": "World generation requires high-quality novel views as well as persistent 3D reconstructions that preserve scene structure and texture detail at novel viewpoints. We present TerraWeld, which reconstructs persistent 3D Gaussian scenes from sparse generated panoramas by first building a geometric scaffold and then welding visual details into it one location at a time. We refine geometry predicted by a camera-conditioned feed-forward 3D reconstruction model through patch-wise depth alignment (TerraAlign) to reduce cross-view surface separation and establish a coherent scene scaffold. A tailored fe"
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-29",
+   "title": "Real-Time Computer Use Agents with Asymmetric Self-Play",
+   "url": "https://arxiv.org/abs/2612.41976",
+   "repo": "",
+   "signal": "25 upvotes",
+   "summary": "SpeedCUA pairs a fast 4B executor with a 27B supervisor and trains them via collaborative self-play reinforcement learning to complete computer-use tasks more quickly while preserving high success."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-29",
+   "title": "FileMem: Remembering Personal Files at the Right Level of Detail",
+   "url": "https://arxiv.org/abs/2612.42665",
+   "repo": "https://github.com/synvo-ai/FileMem",
+   "signal": "23 upvotes",
+   "summary": "FileMem stores observations at multiple fidelities and selectively inspects source regions to answer claims, improving file retrieval and answer accuracy while reducing unsupported claims and query-time perception."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-29",
+   "title": "Code2Pref: Visual Code as an Interface for Constructing Multimodal Preference",
+   "url": "https://arxiv.org/abs/2612.45136",
+   "repo": "",
+   "signal": "21 upvotes",
+   "summary": "Code2Pref uses executable visual code constraints to construct multimodal preference data, improving reward model evaluation and reinforcement learning for text-to-image diffusion models."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-28",
+   "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+   "url": "https://arxiv.org/abs/2612.41456",
+   "repo": "https://github.com/H-EmbodVis/Uspace",
+   "signal": "114 upvotes",
+   "summary": "Uspace is a native multimodal large language model that unifies streaming spatial reasoning and 3D reconstruction by decoding per-frame depth and camera pose from hidden states while answering spatial questions and deciding when to respond, aided by a temporal vision encoder called StreamLink."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-28",
+   "title": "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule",
+   "url": "https://arxiv.org/abs/2612.34357",
+   "repo": "https://github.com/AMAP-ML/ASM",
+   "signal": "62 upvotes",
+   "summary": "Angle-Scheduled Muon replaces Muon's implicit step decay with an explicit angular-step schedule that scales updates relative to current weight norms, improving language modeling and image classification with minimal overhead."
+  },
+  {
+   "source": "huggingface",
+   "date": "2026-12-28",
+   "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
+   "url": "https://arxiv.org/abs/2612.37610",
+   "repo": "",
+   "signal": "34 upvotes",
+   "summary": "Talk2Switch and SHINE let robots respond to spoken task revisions without resetting the environment, using shared scene memory and self-improvement to raise instruction and interaction success."
+  },
+  {
+   "source": "github",
+   "date": "2026-12-30",
+   "title": "DeadInternetStudios/wet-pixels: Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
+   "url": "https://github.com/DeadInternetStudios/wet-pixels",
+   "repo": "https://github.com/DeadInternetStudios/wet-pixels",
+   "signal": "6020 stars",
+   "summary": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot."
+  },
+  {
+   "source": "github",
+   "date": "2026-12-28",
+   "title": "colombo-77/Trapman: Endless honeypot maze for AI attack agents",
+   "url": "https://github.com/colombo-77/Trapman",
+   "repo": "https://github.com/colombo-77/Trapman",
+   "signal": "3314 stars",
+   "summary": "Endless honeypot maze for AI attack agents"
+  },
+  {
+   "source": "github",
+   "date": "2026-12-29",
+   "title": "anomalyco/bleed: A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
+   "url": "https://github.com/anomalyco/bleed",
+   "repo": "https://github.com/anomalyco/bleed",
+   "signal": "2681 stars",
+   "summary": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account."
+  },
+  {
+   "source": "github",
+   "date": "2026-12-29",
+   "title": "andrew-babo/gflow4ai: GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
+   "url": "https://github.com/andrew-babo/gflow4ai",
+   "repo": "https://github.com/andrew-babo/gflow4ai",
+   "signal": "2189 stars",
+   "summary": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts."
+  },
+  {
+   "source": "github",
+   "date": "2026-12-28",
+   "title": "adramelech-labs/not-just-x: Anti-slop and humanizer skill for every medium: English and Indonesian, with beta Mandarin, Japanese, Korean and French. Detects machine-made habits, keeps facts and voice. No frontier model required.",
+   "url": "https://github.com/adramelech-labs/not-just-x",
+   "repo": "https://github.com/adramelech-labs/not-just-x",
+   "signal": "1206 stars",
+   "summary": "Anti-slop and humanizer skill for every medium: English and Indonesian, with beta Mandarin, Japanese, Korean and French. Detects machine-made habits, keeps facts and voice. No frontier model required."
+  },
+  {
+   "source": "github",
+   "date": "2026-12-30",
+   "title": "xraymemory/shrooms.md: LOG IN, TURN ON, FREAK OUT",
+   "url": "https://github.com/xraymemory/shrooms.md",
+   "repo": "https://github.com/xraymemory/shrooms.md",
+   "signal": "1190 stars",
+   "summary": "LOG IN, TURN ON, FREAK OUT"
+  },
+  {
+   "source": "github",
+   "date": "2026-12-28",
+   "title": "every-app/openhawk: The PostHog alternative that's 10x cheaper, 10x easier to self-host, and 100% open source.",
+   "url": "https://github.com/every-app/openhawk",
+   "repo": "https://github.com/every-app/openhawk",
+   "signal": "751 stars",
+   "summary": "The PostHog alternative that's 10x cheaper, 10x easier to self-host, and 100% open source."
+  },
+  {
+   "source": "github",
+   "date": "2027-01-01",
+   "title": "7shdcd77cb-ship-it/awesome-free-ai-apis: 3,992+ live truth-audited free AI, Photo/Video Gen, Parsing/SERP, AI Coworkers, Sandboxes, Dev Tools & Grants across 9 departments with daily auto-validator — by @AlStack",
+   "url": "https://github.com/7shdcd77cb-ship-it/awesome-free-ai-apis",
+   "repo": "https://github.com/7shdcd77cb-ship-it/awesome-free-ai-apis",
+   "signal": "682 stars",
+   "summary": "3,992+ live truth-audited free AI, Photo/Video Gen, Parsing/SERP, AI Coworkers, Sandboxes, Dev Tools & Grants across 9 departments with daily auto-validator — by @AlStack"
+  },
+  {
+   "source": "github",
+   "date": "2026-12-26",
+   "title": "bikinmotion/bloodmotion: Hyperframes alternative, written in blood language, HTML to video engine, without a browser",
+   "url": "https://github.com/bikinmotion/bloodmotion",
+   "repo": "https://github.com/bikinmotion/bloodmotion",
+   "signal": "670 stars",
+   "summary": "Hyperframes alternative, written in blood language, HTML to video engine, without a browser"
+  },
+  {
+   "source": "github",
+   "date": "2026-12-28",
+   "title": "marcohildebrandmh-ops/booca-all-sports: Free 3D compendium of human movement: one muscle figure, man or woman, 414 sports, 1,928 motions. See which muscle works, live in the browser. Refine motions with your own AI (MCP + skills). For animation, games and learning. Not medical or training advice, most muscle values are calculated. Read DISCLAIMER.md.",
+   "url": "https://github.com/marcohildebrandmh-ops/booca-all-sports",
+   "repo": "https://github.com/marcohildebrandmh-ops/booca-all-sports",
+   "signal": "637 stars",
+   "summary": "Free 3D compendium of human movement: one muscle figure, man or woman, 414 sports, 1,928 motions. See which muscle works, live in the browser. Refine motions with your own AI (MCP + skills). For animation, games and learning. Not medical or training advice, most muscle values are calculated. Read DISCLAIMER.md."
+  },
+  {
+   "source": "github",
+   "date": "2026-12-27",
+   "title": "abedelez/assemblium: Experimental web & AI-agent browser in < 1 MB of pure x86-64 NASM assembly (0 libc, 0 external libs): live YouTube, PQ TLS 1.3 + HTTP/3, H.264 Main/AAC-LC/MSE, Shadow DOM, Set-of-Mark, 10-tool MCP, Playwright CDP, DOOM & WebGPU AVX2 JIT — Linux, Windows & macOS.",
+   "url": "https://github.com/abedelez/assemblium",
+   "repo": "https://github.com/abedelez/assemblium",
+   "signal": "635 stars",
+   "summary": "Experimental web & AI-agent browser in < 1 MB of pure x86-64 NASM assembly (0 libc, 0 external libs): live YouTube, PQ TLS 1.3 + HTTP/3, H.264 Main/AAC-LC/MSE, Shadow DOM, Set-of-Mark, 10-tool MCP, Playwright CDP, DOOM & WebGPU AVX2 JIT — Linux, Windows & macOS."
+  },
+  {
+   "source": "github",
+   "date": "2026-12-26",
+   "title": "lusor-ai/blood-phone: Pure-Blood mobile phone CLI and stdio MCP server (1.5 MB single binary, ~1 ms cold start, zero deps). For zero-Xcode iOS 27+ see lusor-ai/phone-cli.",
+   "url": "https://github.com/lusor-ai/blood-phone",
+   "repo": "https://github.com/lusor-ai/blood-phone",
+   "signal": "623 stars",
+   "summary": "Pure-Blood mobile phone CLI and stdio MCP server (1.5 MB single binary, ~1 ms cold start, zero deps). For zero-Xcode iOS 27+ see lusor-ai/phone-cli."
+  }
+ ]
+}
