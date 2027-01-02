@@ -1,23 +1,15 @@
-Last updated: 2026-12-29
+Last updated: 2027-01-02
 
-## New Papers (this run — 2026-12-29)
+## New Papers (this run — 2027-01-02)
 
-No JournalClub or AlphaSignal emails since 2026-12-26. Candidates come from the Hugging Face Daily Papers feed (2026-12-28). Nothing scored 8 or higher, so no POC today.
+No JournalClub or AlphaSignal emails after 2026-12-31. Candidates come from the Hugging Face Daily Papers feed (2027-01-01). Neither scored 8 or higher, so no POC today.
 
-### 🧊 [One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction (Uspace)] — Score 4/10
-**Source:** Hugging Face Daily Papers · 2026-12-28
-**Link:** https://arxiv.org/abs/2612.41456
-Streaming multimodal LLM that decodes per-frame depth and camera pose while answering spatial questions. Vision and 3D focus, little for RAG, agents or inference. Overlaps the streaming 3D entries already scored (Delta3R, ALIVE).
+### 🛠️ [webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?] — Score 7/10
+**Source:** Hugging Face Daily Papers · 2027-01-01
+**Link:** https://arxiv.org/abs/2612.44359
+Execution-based benchmark where coding agents rebuild a live web app from black-box interaction only; frontier models fall short of near-complete reconstruction. Relevant to agent evaluation, but it is a benchmark with no transferable method to demo. Code: https://github.com/NJUNLP/webProgramBench
 
-### ⚙️ [Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule] — Score 5/10
-**Source:** Hugging Face Daily Papers · 2026-12-28
-**Link:** https://arxiv.org/abs/2612.34357
-Explicit angular-step schedule for the Muon optimizer. Pretraining-side, tangential for a production AI engineer.
-
-### 🤖 [Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent] — Score 4/10
-**Source:** Hugging Face Daily Papers · 2026-12-28
-**Link:** https://arxiv.org/abs/2612.37610
-Robot task revision by speech (Talk2Switch, SHINE). Agent-adjacent but robotics-specific.
-
-### Re-listed (not re-scored)
-- Not-just-x (GitHub, 633 stars): an anti-slop writing skill, not a paper; skipped.
+### 🤖 [DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models] — Score 4/10
+**Source:** Hugging Face Daily Papers · 2027-01-01
+**Link:** https://arxiv.org/abs/2612.51192
+Test-time self-improvement for robotic world-action models using imagined videos. Robotics and video generation, tangential to LLM engineering. Code: https://github.com/jyzhang1208/DreamOne
